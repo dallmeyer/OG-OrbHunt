@@ -280,7 +280,9 @@
 
 (defun orb-hunt-level? ()
   (dotimes (idx 11)
-    (when (and (-> *level* level idx) 
+    (when (and *level*
+               (-> *level* level idx)
+               (nonzero? (-> *level* level idx info))
                (logtest? (-> *level* level idx info level-flags) (level-flags orb-hunt)))
       (return #t)
       )

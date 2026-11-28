@@ -1988,17 +1988,49 @@
           (+! (-> *game-info* skill-per-level 42) (the int (-> self pickup-amount)))
           (true! *orb-count-updated?*)
           )
-        ;; (('task-manager-ctywide-bbush-get-to)
-        ;;   ;; TODO
-        ;;   )
-        ;; (('task-manager-desert-bbush-get-to)
-        ;;   ;; TODO
-        ;;   )
+        (('task-manager-ctywide-bbush-get-to)
+          (let ((get-to-idx (-> (the task-manager par) info index)))
+            (format 0 "ctywide-bbush-get-to (index ~D) increment by ~D~%" get-to-idx (the int (-> self pickup-amount)))
+            (case get-to-idx
+              ((0 2 3 4) ;; ctygenb
+                (+! (-> *game-info* skill-per-level 25) (the int (-> self pickup-amount))))
+              ((1 5) ;; ctyslumb
+                (+! (-> *game-info* skill-per-level 40) (the int (-> self pickup-amount))))
+              ((6 7) ;; ctyslumc
+                (+! (-> *game-info* skill-per-level 39) (the int (-> self pickup-amount))))
+              ((8 9) ;; ctysluma
+                (+! (-> *game-info* skill-per-level 59) (the int (-> self pickup-amount))))
+              ((10 11) ;; ctyindb
+                (+! (-> *game-info* skill-per-level 23) (the int (-> self pickup-amount))))
+              ((12 13 14) ;; ctyinda
+                (+! (-> *game-info* skill-per-level 24) (the int (-> self pickup-amount))))
+              ((15 16 17 18) ;; ctyport
+                (+! (-> *game-info* skill-per-level 43) (the int (-> self pickup-amount))))
+              (else
+                (format 0 "UNHANDLED ctywide-bbush-get-to index ~D~%" get-to-idx)
+                )
+              )
+            )
+          )
+        (('task-manager-desert-bbush-get-to)
+          ;; TODO
+          (let ((get-to-idx (-> (the task-manager par) info index)))
+            (format 0 "desert-bbush-get-to (index ~D) increment by ~D~%" get-to-idx (the int (-> self pickup-amount)))
+            (case get-to-idx
+              ;; ((0 2 3 4) ;; ctygenb
+              ;;   (+! (-> *game-info* skill-per-level 25) (the int (-> self pickup-amount))))
+              (else
+                (format 0 "UNHANDLED desert-bbush-get-to index ~D~%" get-to-idx)
+                )
+              )
+            )
+          )
+        ;; TODO: jetboard, turret, marauders, satellite, ring/spirit/timer races, kleever shit, kill bugs, etc
         (else
           (cond
             ((-> self entity)
               (format 0 "other ~A increment by ~D~%" (-> par type symbol) (the int (-> self pickup-amount)))
-              (increment-skill-per-level (-> self entity) 1)
+              (increment-skill-per-level (-> self entity) (the int (-> self pickup-amount)))
               )
             (else
               (format 0 "unknown increment ~A with no entity~%" (-> par type symbol))
