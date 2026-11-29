@@ -1305,7 +1305,7 @@
     (('wascity-market-basket-b-17) (set-vector-meters! (-> arg0 extra trans) 2179.71  42.93  -58.65 )) ;; rooftop on right side towards garage, leaper shenanigans from further down
     (('wascity-market-sack-b-40) (set-vector-meters! (-> arg0 extra trans) 2429.66  51.29  -271.22)) ;; rooftop on right side of wasstada, around corner from vanilla (leaper shenanigans over invis wall, skill-199 hint)
     (('wascity-market-crate-59) (set-vector-meters! (-> arg0 extra trans) 2347.09  39.03  -198.77 )) ;; under grindrail on roof
-    
+
     (('des-burning-bush-18) (set-vector-meters! (-> arg0 extra trans) 2306.7207 39.8699 111.0300) ;; stoop near garage
       (quaternion-set! (-> arg0 quat)  0.0468  -0.7245  0.0684  0.6842))
     (('des-burning-bush-19) (set-vector-meters! (-> arg0 extra trans) 2283.6596 44.3900 -138.7708) ;; rooftop where 5 orbs normally
@@ -2249,7 +2249,7 @@
     ((or (= (level-status? *level* 'mhcitya #f) 'active)
          (= (level-status? *level* 'mhcityb #f) 'active))
       (set! (-> ctywide borrow borrow-info 4) '(lctydest display)))
-    (else
+    ((= (car (-> ctywide borrow borrow-info 4)) 'lctydest)
       (set! (-> ctywide borrow borrow-info 4) #f))
     )
 

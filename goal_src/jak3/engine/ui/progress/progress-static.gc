@@ -464,10 +464,15 @@
         (when val
           (initialize! *game-info* 'dead (the-as game-save #f) "hiphog-start" (the-as resetter-spec #f)))))
     (new 'static 'menu-generic-confirm-option
+      :name (text-id progress-warp-onintent)
+      :on-confirm (lambda ((val symbol))
+        (when val
+          (initialize! *game-info* 'dead (the-as game-save #f) "onintent-start" (the-as resetter-spec #f)))))
+    (new 'static 'menu-generic-confirm-option
       :name (text-id progress-warp-freehq)
       :on-confirm (lambda ((val symbol))
         (when val
-          (initialize! *game-info* 'dead (the-as game-save #f) "freehq-start" (the-as resetter-spec #f)))))
+          (initialize! *game-info* 'dead (the-as game-save #f) "ctyslumc-freehq-exit" (the-as resetter-spec #f)))))
     )
   )
 
