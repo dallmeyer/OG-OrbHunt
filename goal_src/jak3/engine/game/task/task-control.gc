@@ -212,6 +212,7 @@
                     (when (and v1-1 (-> (the-as level-load-info v1-1) borrow))
                       (case s5-0
                         (('alias)
+                          ;; TODO - 'lbbring2 'lbbtcha1 'lbbspirt 'lbbspid 'desrally 'destrack
                          (set! a0-11 (cond
                                        ((-> (the-as pair a0-11) car)
                                         (empty)
@@ -226,7 +227,7 @@
                          )
                         (else
                           (case (-> (the-as pair a0-11) car)
-                            (('lbbring6)
+                            (('lbbring1 'lbbring3 'lbbring4 'lbbring5 'lbbring6 'lbbsprt2 'lbbsprt3 'lbbtcha2 'lwasbbv)
                               ;; allowlisted side mission
                               (set! (-> (the-as level-load-info v1-1) borrow borrow-info (/ (the-as int s5-0) 8)) a0-11)
                               )
@@ -3239,6 +3240,24 @@
       (while gp-1
         (send-event (ppointer->process gp-1) 'notify 'die)
         (set! gp-1 (-> gp-1 0 brother))
+        )
+      )
+    ;; clean up side mission borrow levels
+    (case (-> self node-info manager level)
+      (('lbbring1 'lwasbbv)
+        (set! (-> wasall borrow borrow-info 0) #f)
+        )
+      (('lbbring2 'lbbtcha1 'lbbspirt 'lbbspid 'desrally 'destrack)
+        ;; TODO - desert-game alias thing?
+        )
+      (('lbbring3 'lbbring4 'lbbsprt2 'lbbtcha2)
+        (set! (-> waswide borrow borrow-info 0) #f)
+        )
+      (('lbbring5 'lbbring6 'lbbsprt3)
+        (set! (-> ctywide borrow borrow-info 4) #f)
+        )
+      (else
+        (format 0 "unhandled task-manager complete level ~A~%" (-> self node-info level))
         )
       )
     (when (not (logtest? (game-task-node-flag no-hud-wait) (-> self node-info flags)))

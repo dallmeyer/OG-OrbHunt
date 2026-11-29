@@ -561,7 +561,7 @@
                                  :color (new 'static 'rgba :r #x80 :g #x80 :b #x80 :a #x80)
                                  )
                                (new 'static 'minimap-class-node
-                                 :default-position (new 'static 'vector :x 9377382.0 :y 93798.4 :z 92160.0 :w 1.0)
+                                 :default-position (new 'static 'vector :x (meters 2306.7207) :y (meters 39.8699) :z (meters 111.0300) :w 1.0)
                                  :flags (minimap-flag bigmap local-only wasall waswide)
                                  :name "bbush-wasa-1"
                                  :icon-xy (new 'static 'vector2ub :data (new 'static 'array uint8 2 #x1 #x0))

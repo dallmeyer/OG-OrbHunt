@@ -1305,24 +1305,20 @@
     (('wascity-market-basket-b-17) (set-vector-meters! (-> arg0 extra trans) 2179.71  42.93  -58.65 )) ;; rooftop on right side towards garage, leaper shenanigans from further down
     (('wascity-market-sack-b-40) (set-vector-meters! (-> arg0 extra trans) 2429.66  51.29  -271.22)) ;; rooftop on right side of wasstada, around corner from vanilla (leaper shenanigans over invis wall, skill-199 hint)
     (('wascity-market-crate-59) (set-vector-meters! (-> arg0 extra trans) 2347.09  39.03  -198.77 )) ;; under grindrail on roof
-    (('des-burning-bush-19)
-      (set-vector-meters! (-> arg0 extra trans) 2283.91  44.57  -140.29) ;; 
-      )
-    (('des-burning-bush-20)
-      (set-vector-meters! (-> arg0 extra trans) 2294.16  50.40  9.99) ;; 
-      )
-    (('des-burning-bush-35)
-      (set-vector-meters! (-> arg0 extra trans) 2279.04  21.77  -6.85 ) ;; 
-      )
-    (('des-burning-bush-18)
-      (set-vector-meters! (-> arg0 extra trans) 2305.98  39.81  110.94 ) ;; 
-      )
-    (('des-burning-bush-30)
-      (set-vector-meters! (-> arg0 extra trans) 2235.13  31.04  -183.59 ) ;; 
-      )
-    (('des-burning-bush-21)
-      (set-vector-meters! (-> arg0 extra trans) 2411.80  40.28  -281.46 ) ;; 
-      )
+    
+    (('des-burning-bush-18) (set-vector-meters! (-> arg0 extra trans) 2306.7207 39.8699 111.0300) ;; stoop near garage
+      (quaternion-set! (-> arg0 quat)  0.0468  -0.7245  0.0684  0.6842))
+    (('des-burning-bush-19) (set-vector-meters! (-> arg0 extra trans) 2283.6596 44.3900 -138.7708) ;; rooftop where 5 orbs normally
+      (quaternion-set! (-> arg0 quat)  -0.0052  0.9847  0.0296  0.1710))
+    (('des-burning-bush-20) (set-vector-meters! (-> arg0 extra trans) 2294.1599 50.3400 9.9899) ;; oob rooftop near garage
+      (quaternion-set! (-> arg0 quat)  0.0000  0.8246  0.0000  0.5657))
+    (('des-burning-bush-21) (set-vector-meters! (-> arg0 extra trans) 2411.6582 40.2200 -281.7869) ;; rooftop on left exiting arena
+      (quaternion-set! (-> arg0 quat)  -0.0059  -0.6940  0.0062  0.7198))
+    (('des-burning-bush-30) (set-vector-meters! (-> arg0 extra trans) 2235.1298 30.9699 -183.5899)
+      (quaternion-set! (-> arg0 quat)  -0.0238  0.8430  0.0052  0.5372))
+    (('des-burning-bush-35) (set-vector-meters! (-> arg0 extra trans) 2278.9079 21.6399 -6.9250)
+      (quaternion-set! (-> arg0 quat)  0.2194  -0.2942  0.0439  0.9291))
+
     (('wascity-cactus-5) (set-vector-meters! (-> arg0 extra trans) 2125.6257 25.8089 -216.6475))
 
     ;; ====== WASCITYB (spargus west) ======

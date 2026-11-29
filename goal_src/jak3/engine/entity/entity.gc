@@ -692,7 +692,7 @@
 
     ;; orb hunt - modify positions early for birth stuff (race rings)
     (case (res-lump-struct this 'name string) :comp name=
-      ;; lbbring6
+      ;; burning-bush-28 / burning-bush-inda-1 / city-bbush-ring-6 / lbbring6
       (('desert-chase-ring-108) (set-vector-meters! (-> this trans) 847.7819 15.5553 1122.1824)
         (quaternion-set! (-> this quat) 0.0000 0.7065 0.0000 0.7077))
       (('desert-chase-ring-146) (set-vector-meters! (-> this trans) 955.9342 29.3548 1133.5762)
@@ -771,6 +771,9 @@
         (quaternion-set! (-> this quat) 0.0000 -0.1759 0.0000 0.9843))
       (('desert-chase-ring-145) (set-vector-meters! (-> this trans) 726.2301 45.1308 1415.6062)
         (quaternion-set! (-> this quat) 0.0000 -0.1033 0.0000 0.9946))
+      ;; TODO
+      ;; lbbring3 / wasb-5 / des-burning-bush-27
+      ;; lbbring4 / wasa-5 / des-burning-bush-30
       )
 
     (vector-copy! (-> v1-4 trans) (-> this trans))
