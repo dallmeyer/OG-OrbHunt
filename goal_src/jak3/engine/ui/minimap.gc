@@ -425,7 +425,7 @@
                                  :color (new 'static 'rgba :r #x80 :g #x80 :b #x80 :a #x80)
                                  )
                                (new 'static 'minimap-class-node
-                                 :default-position (new 'static 'vector :x 15650816.0 :y 149913.6 :z 2943385.5 :w 1.0)
+                                 :default-position (new 'static 'vector :x (meters 3983.3786) :y (meters 45.8575) :z (meters 1113.3309) :w 1.0)
                                  :flags (minimap-flag bigmap local-only desert)
                                  :name "bbush-desd"
                                  :icon-xy (new 'static 'vector2ub :data (new 'static 'array uint8 2 #x1 #x0))
@@ -513,7 +513,7 @@
                                  :color (new 'static 'rgba :r #x80 :g #x80 :b #x80 :a #x80)
                                  )
                                (new 'static 'minimap-class-node
-                                 :default-position (new 'static 'vector :x 8704819.0 :y 148684.8 :z 5840896.0 :w 1.0)
+                                 :default-position (new 'static 'vector :x (meters 2120.1806) :y (meters 22.8030) :z (meters 1634.1867) :w 1.0)
                                  :flags (minimap-flag bigmap local-only desert)
                                  :name "bbush-desd-2"
                                  :icon-xy (new 'static 'vector2ub :data (new 'static 'array uint8 2 #x1 #x0))
@@ -545,7 +545,7 @@
                                  :color (new 'static 'rgba :r #x80 :g #x80 :b #x80 :a #x80)
                                  )
                                (new 'static 'minimap-class-node
-                                 :default-position (new 'static 'vector :x 16105472.0 :y 54886.4 :z 5789696.0 :w 1.0)
+                                 :default-position (new 'static 'vector :x (meters 4032.9780) :y (meters 27.5362) :z (meters 1643.2352) :w 1.0)
                                  :flags (minimap-flag bigmap local-only desert)
                                  :name "bbush-desd-3"
                                  :icon-xy (new 'static 'vector2ub :data (new 'static 'array uint8 2 #x1 #x0))

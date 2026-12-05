@@ -969,13 +969,13 @@
 
 (define *burning-bush-get-on-info*
   (new 'static 'boxed-array :type burning-bush-get-on-info
-    (new 'static 'burning-bush-get-on-info ;; index 0
-      :trans (new 'static 'vector :x 15826067.0 :y 294066.6 :z 2348413.8 :w 1.0)
+    (new 'static 'burning-bush-get-on-info ;; index 0 (des-burning-bush-1 / desd / desert-bbush-get-to-1)
+      :trans (new 'static 'vector :x (meters 3691.4741) :y (meters 102.8146) :z (meters 718.4483) :w 1.0)
       :quat (new 'static 'quaternion :x 0.0009 :y 0.4808 :z 0.0009 :w -0.8768)
-      :camera-trans (new 'static 'vector :x 15828972.0 :y 307578.47 :z 2379081.2 :w 1.0)
-      :camera-rot (new 'static 'array float 9 -0.9999 0.0 0.0074 -0.0009 0.9911 -0.1331 -0.0074 -0.1331 -0.991)
-      :time 6000.0
-      :fov 10922.667
+      :camera-trans (new 'static 'vector :x (meters 3691.1533) :y (meters 105.4395) :z (meters 716.7601) :w 1.0)
+      :camera-rot (new 'static 'array float 9 0.9539 0.0000 -0.2998 0.1365 0.8902 0.4345 0.2669 -0.4554 0.8492)
+      :time 6200.0
+      :fov 13922.667
       )
     (new 'static 'burning-bush-get-on-info ;; index 1
       :trans (new 'static 'vector :x 3697802.5 :y 412520.44 :z 6895680.5 :w 1.0)
@@ -1057,13 +1057,13 @@
       :time 6000.0
       :fov 16384.0
       )
-    (new 'static 'burning-bush-get-on-info ;; index 11
-      :trans (new 'static 'vector :x 9236149.0 :y 43447.5 :z 6553425.0 :w 1.0)
-      :quat (new 'static 'quaternion :y 0.7227 :w 0.6911)
-      :camera-trans (new 'static 'vector :x 9367670.0 :y 67202.664 :z 6607653.5 :w 1.0)
-      :camera-rot (new 'static 'array float 9 -0.3072 0.0 0.9516 0.1112 0.9931 0.0359 -0.9451 0.1169 -0.3051)
-      :time 4800.0
-      :fov 10922.667
+    (new 'static 'burning-bush-get-on-info ;; index 11 (des-burning-bush-12 / desd-2 / desert-bbush-get-to-12)
+      :trans (new 'static 'vector :x (meters 2112.7548) :y (meters 65.9516) :z (meters 1615.2543) :w 1.0)
+      :quat (new 'static 'quaternion :x 0.0009 :y 0.4808 :z 0.0009 :w -0.8768)
+      :camera-trans (new 'static 'vector :x (meters 2102.3671) :y (meters 73.4955) :z (meters 1612.8837) :w 1.0)
+      :camera-rot (new 'static 'array float 9 0.1798 0.0000 -0.9836 0.2361 0.9707 0.0431 0.9549 -0.2401 0.1745)
+      :time 4200.0
+      :fov 11922.667
       )
     (new 'static 'burning-bush-get-on-info ;; index 12
       :trans (new 'static 'vector :x 10618439.0 :y 113487.875 :z 10291461.0 :w 1.0)
@@ -1089,12 +1089,12 @@
       :time 9300.0
       :fov 14563.556
       )
-    (new 'static 'burning-bush-get-on-info ;; index 15
-      :trans (new 'static 'vector :x 16549387.0 :y 106001.2 :z 6772071.0 :w 1.0)
+    (new 'static 'burning-bush-get-on-info ;; index 15 (des-burning-bush-16 / desd-3 / desert-bbush-get-to-16)
+      :trans (new 'static 'vector :x (meters 4425.1694) :y (meters 7.6868) :z (meters 1336.8468) :w 1.0)
       :quat (new 'static 'quaternion :y 0.8949 :w 0.4461)
-      :camera-trans (new 'static 'vector :x 16576971.0 :y 121950.21 :z 6763736.0 :w 1.0)
-      :camera-rot (new 'static 'array float 9 0.4199 0.0 0.9075 -0.1935 0.9769 0.0895 -0.8866 -0.2132 0.4102)
-      :time 5400.0
+      :camera-trans (new 'static 'vector :x (meters 4430.8251) :y (meters 9.8383) :z (meters 1337.0350) :w 1.0)
+      :camera-rot (new 'static 'array float 9 0.3304 0.0000 0.9438 0.0601 0.9979 -0.0210 -0.9419 0.0636 0.3297)
+      :time 4500.0
       :fov 14563.556
       )
     (new 'static 'burning-bush-get-on-info ;; index 16

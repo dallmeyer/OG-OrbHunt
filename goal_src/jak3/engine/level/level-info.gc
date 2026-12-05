@@ -13443,13 +13443,13 @@
                      :name "desert-bbush-desd"
                      :level 'desert
                      :flags (continue-flags no-auto race)
-                     :trans (new 'static 'vector :x 15651864.0 :y 142954.5 :z 2969713.8 :w 1.0)
-                     :camera-trans (new 'static 'vector :x 15653079.0 :y 164021.45 :z 3020865.5 :w 1.0)
-                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 26 #x7ff1 42 #x31f))
-                     :camera-rot (new 'static 'array int16 9 -32757 0 #x2fb -91 #x7f0c -3951 -756 -3951 -32517)
+                     :trans (new 'static 'vector :x (meters 3987.1921) :y (meters 45.8887) :z (meters 1116.3321) :w 1.0)
+                     :camera-trans (new 'static 'vector :x (meters 3998.0817) :y (meters 50.7010) :z (meters 1113.4425) :w 1.0)
+                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 3 25897 49 -20074))
+                     :camera-rot (new 'static 'array int16 9 8352 0 31684 -3928 32514 1035 -31440 -4062 8288)
                      :on-goto #f
                      :vis-nick 'desert
-                     :vehicle-type #x1c
+                     :vehicle-type #x1b
                      :want-count 4
                      :want (new 'static 'inline-array level-buffer-state-small 4
                        (new 'static 'level-buffer-state-small :name 'wasall :display? 'special)
@@ -13663,13 +13663,13 @@
                      :name "desert-bbush-desd-2"
                      :level 'desert
                      :flags (continue-flags no-auto race)
-                     :trans (new 'static 'vector :x 8716551.0 :y 143261.7 :z 5828874.0 :w 1.0)
-                     :camera-trans (new 'static 'vector :x 8747487.0 :y 163276.8 :z 5793088.5 :w 1.0)
-                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 0 -11006 0 #x788b))
-                     :camera-rot (new 'static 'array int16 9 #x60e1 0 #x53a1 -2591 #x7f0c #xbbc -21252 -3968 #x6029)
+                     :trans (new 'static 'vector :x (meters 2124.3366) :y (meters 21.7584) :z (meters 1632.5637) :w 1.0)
+                     :camera-trans (new 'static 'vector :x (meters 2129.5390) :y (meters 26.5795) :z (meters 1642.5684) :w 1.0)
+                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 20 9732 47 -31288))
+                     :camera-rot (new 'static 'array int16 9 -27218 0 18243 -2385 32485 -3558 -18086 -4283 -26985)
                      :on-goto #f
                      :vis-nick 'desert
-                     :vehicle-type #x1c
+                     :vehicle-type #x1b ;; no vehicle
                      :want-count 4
                      :want (new 'static 'inline-array level-buffer-state-small 4
                        (new 'static 'level-buffer-state-small :name 'wasall :display? 'special)
@@ -13743,13 +13743,13 @@
                      :name "desert-bbush-desd-3"
                      :level 'desert
                      :flags (continue-flags no-auto race)
-                     :trans (new 'static 'vector :x 16138061.0 :y 54162.227 :z 5788602.0 :w 1.0)
-                     :camera-trans (new 'static 'vector :x 16187264.0 :y 75255.4 :z 5774467.5 :w 1.0)
-                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 0 -32511 0 #xfe2))
-                     :camera-rot (new 'static 'array int16 9 #x1443 0 #x7e5e -3915 #x7f0c #x271 -32114 -3964 #x141b)
+                     :trans (new 'static 'vector :x (meters 4030.8322) :y (meters 27.6043) :z (meters 1647.6289) :w 1.0)
+                     :camera-trans (new 'static 'vector :x (meters 4037.2814) :y (meters 32.7301) :z (meters 1658.2348) :w 1.0)
+                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 32 29072 41 15114))
+                     :camera-rot (new 'static 'array int16 9 -29800 0 13624 -1611 32537 -3524 -13528 -3875 -29591)
                      :on-goto #f
                      :vis-nick 'desert
-                     :vehicle-type #x1c
+                     :vehicle-type #x1b
                      :want-count 4
                      :want (new 'static 'inline-array level-buffer-state-small 4
                        (new 'static 'level-buffer-state-small :name 'wasall :display? 'special)

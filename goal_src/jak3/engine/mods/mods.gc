@@ -1622,6 +1622,14 @@
     (('light-eco-vent-45) (set-vector-meters! (-> arg0 extra trans) 2436.0107 108.5259 560.3179))
     (('dark-eco-vent-18) (set-vector-meters! (-> arg0 extra trans) 2447.9020 108.5351 582.6896))
     
+    ;; DESERTD
+    (('des-burning-bush-1) (set-vector-meters! (-> arg0 extra trans) 3983.3786 45.8575 1113.3309) ;; bigger island
+      (quaternion-set! (-> arg0 quat)  -0.0015  0.3614  -0.0040  0.9323))
+    (('des-burning-bush-12) (set-vector-meters! (-> arg0 extra trans) 2120.1806 22.8030 1634.1867) ;; in waterfall
+      (quaternion-set! (-> arg0 quat)  0.1148  0.7789  -0.0440  0.6149))
+    (('des-burning-bush-16) (set-vector-meters! (-> arg0 extra trans) 4032.9780 27.5362 1643.2352) ;; other island
+      (quaternion-set! (-> arg0 quat)  -0.0099  -0.1799  -0.0412  0.9827))
+
     )
   (none))
 
