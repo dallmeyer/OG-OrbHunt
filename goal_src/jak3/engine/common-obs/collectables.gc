@@ -1981,32 +1981,30 @@
           )
         (('gungame-mgr-1 'gungame-mgr-2 'gungame-mgr-3 'gungame-mgr-4 'gungame-mgr-rnc)
           (format 0 "gungame increment by ~D~%" (the int (-> self fact pickup-amount)))
-          (+! (-> *game-info* skill-per-level 19) (the int (-> self fact pickup-amount)))
-          (true! *orb-count-updated?*)
+          (increment-skill-per-level-by-idx 19 (the int (-> self fact pickup-amount)))
           )
         (('power-game)
           (format 0 "power-game increment by ~D~%" (the int (-> self fact pickup-amount)))
-          (+! (-> *game-info* skill-per-level 42) (the int (-> self fact pickup-amount)))
-          (true! *orb-count-updated?*)
+          (increment-skill-per-level-by-idx 42 (the int (-> self fact pickup-amount)))
           )
         (('task-manager-ctywide-bbush-get-to)
           (let ((get-to-idx (-> (the task-manager par) info index)))
             (format 0 "ctywide-bbush-get-to (index ~D) increment by ~D~%" get-to-idx (the int (-> self fact pickup-amount)))
             (case get-to-idx
               ((0 2 3 4) ;; ctygenb
-                (+! (-> *game-info* skill-per-level 25) (the int (-> self fact pickup-amount))))
+                (increment-skill-per-level-by-idx 25 (the int (-> self fact pickup-amount))))
               ((1 5) ;; ctyslumb
-                (+! (-> *game-info* skill-per-level 40) (the int (-> self fact pickup-amount))))
+                (increment-skill-per-level-by-idx 40 (the int (-> self fact pickup-amount))))
               ((6 7) ;; ctyslumc
-                (+! (-> *game-info* skill-per-level 39) (the int (-> self fact pickup-amount))))
+                (increment-skill-per-level-by-idx 39 (the int (-> self fact pickup-amount))))
               ((8 9) ;; ctysluma
-                (+! (-> *game-info* skill-per-level 59) (the int (-> self fact pickup-amount))))
+                (increment-skill-per-level-by-idx 59 (the int (-> self fact pickup-amount))))
               ((10 11) ;; ctyindb
-                (+! (-> *game-info* skill-per-level 23) (the int (-> self fact pickup-amount))))
+                (increment-skill-per-level-by-idx 23 (the int (-> self fact pickup-amount))))
               ((12 13 14) ;; ctyinda
-                (+! (-> *game-info* skill-per-level 24) (the int (-> self fact pickup-amount))))
+                (increment-skill-per-level-by-idx 24 (the int (-> self fact pickup-amount))))
               ((15 16 17 18) ;; ctyport
-                (+! (-> *game-info* skill-per-level 43) (the int (-> self fact pickup-amount))))
+                (increment-skill-per-level-by-idx 43 (the int (-> self fact pickup-amount))))
               (else
                 (format 0 "UNHANDLED ctywide-bbush-get-to index ~D~%" get-to-idx)
                 )

@@ -9,6 +9,7 @@
 (define *orb-count-updated?* #f)
 (define-extern increment-skill-per-level-side-mish (function game-task int none))
 (define-extern increment-skill-per-level (function entity-actor int none))
+(define-extern increment-skill-per-level-by-idx (function int int none))
 
 (define-extern stop (function symbol int))
 (define-extern start (function symbol continue-point target))
@@ -883,6 +884,16 @@
        (when (< 0.0 arg1)
         (adjust-money-per-level this arg1 arg2)
         (+! (-> this skill-total) arg1)
+        )
+       (when (handle->process arg2)
+        (case (-> (handle->process arg2) type symbol)
+          (('task-manager-vehicle-bbush 'task-manager-bbush-air-time 'task-manager-bbush-total-air-time 'task-manager-bbush-jump-distance 'task-manager-bbush-total-jump-distance 'task-manager-bbush-roll-count)
+            (increment-skill-per-level-by-idx 95 (the int arg1)) ;; desc
+            )
+          (('task-manager-bbush-destroy-interceptors)
+            (increment-skill-per-level-by-idx 89 (the int arg1)) ;; desb
+            )
+          )
         )
        (+! (-> this skill) arg1)
        (if (< 0.0 arg1)

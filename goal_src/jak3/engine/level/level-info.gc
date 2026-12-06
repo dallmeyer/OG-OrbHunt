@@ -13501,19 +13501,19 @@
                      :name "desert-bbush-desc"
                      :level 'desert
                      :flags (continue-flags no-auto race)
-                     :trans (new 'static 'vector :x 3534418.0 :y 324452.75 :z 5562998.5 :w 1.0)
-                     :camera-trans (new 'static 'vector :x 3519780.8 :y 344942.2 :z 5609219.0 :w 1.0)
-                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 -22 -7329 -45 #x7cbe))
+                     :trans (new 'static 'vector :x (meters 986.2203) :y (meters 99.6283) :z (meters 1628.7282) :w 1.0)
+                     :camera-trans (new 'static 'vector :x (meters 993.8398) :y (meters 104.7673) :z (meters 1638.5627) :w 1.0)
+                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 0 -18414 -43 27102))
                      :camera-rot (new 'static 'array int16 9 -31374 0 -9443 #x556 #x7ea3 -4544 #x2481 -4744 -31043)
                      :on-goto #f
                      :vis-nick 'desert
-                     :vehicle-type #x1c
+                     :vehicle-type #x1b
                      :want-count 4
                      :want (new 'static 'inline-array level-buffer-state-small 4
                        (new 'static 'level-buffer-state-small :name 'wasall :display? 'special)
                        (new 'static 'level-buffer-state-small :name 'desert-game :display? 'display)
                        (new 'static 'level-buffer-state-small :name 'desertc :display? 'display)
-                       (new 'static 'level-buffer-state-small :name 'deserta :display? #f)
+                       (new 'static 'level-buffer-state-small :name 'desertf :display? #f)
                        )
                      :want-sound (new 'static 'array symbol 3 'wasall1 'desert1 'desert2)
                      )
@@ -13581,13 +13581,13 @@
                      :name "desert-bbush-desc-2"
                      :level 'desert
                      :flags (continue-flags no-auto race)
-                     :trans (new 'static 'vector :x 6303633.5 :y 313270.7 :z 7291769.5 :w 1.0)
-                     :camera-trans (new 'static 'vector :x 6265247.5 :y 334363.84 :z 7257888.0 :w 1.0)
-                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 0 -32449 0 -4548))
-                     :camera-rot (new 'static 'array int16 9 #x4926 0 -26885 #xded #x7edb #x9b3 #x6819 -4344 #x4882)
+                     :trans (new 'static 'vector :x (meters 469.8410) :y (meters 63.9499) :z (meters 1313.6456) :w 1.0)
+                     :camera-trans (new 'static 'vector :x (meters 457.1467) :y (meters 68.0222) :z (meters 1311.2811) :w 1.0)
+                     :quat (new 'static 'vector4h :data (new 'static 'array int16 4 0 31387 0 9407))
+                     :camera-rot (new 'static 'array int16 9 8456 0 -31656 3515 32564 939 31461 -3638 8404)
                      :on-goto #f
                      :vis-nick 'desert
-                     :vehicle-type #x1c
+                     :vehicle-type #x1b
                      :want-count 4
                      :want (new 'static 'inline-array level-buffer-state-small 4
                        (new 'static 'level-buffer-state-small :name 'wasall :display? 'special)

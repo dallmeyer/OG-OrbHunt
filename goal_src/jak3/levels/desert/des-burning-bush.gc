@@ -977,13 +977,13 @@
       :time 6200.0
       :fov 13922.667
       )
-    (new 'static 'burning-bush-get-on-info ;; index 1
-      :trans (new 'static 'vector :x 3697802.5 :y 412520.44 :z 6895680.5 :w 1.0)
+    (new 'static 'burning-bush-get-on-info ;; index 1 (des-burning-bush-2 / desc / desert-bbush-get-to-2)
+      :trans (new 'static 'vector :x (meters 1031.2838) :y (meters 96.4441) :z (meters 2206.8767) :w 1.0)
       :quat (new 'static 'quaternion :y 0.9992 :w 0.0389)
-      :camera-trans (new 'static 'vector :x 3630403.2 :y 428921.66 :z 6831057.5 :w 1.0)
-      :camera-rot (new 'static 'array float 9 0.8029 0.0 -0.596 0.0794 0.991 0.1069 0.5907 -0.1332 0.7957)
-      :time 6900.0
-      :fov 10922.667
+      :camera-trans (new 'static 'vector :x (meters 1076.0727) :y (meters 145.9524) :z (meters 2214.2399) :w 1.0)
+      :camera-rot (new 'static 'array float 9 -0.4552 0.0000 0.8903 -0.3880 0.9000 -0.1984 -0.8013 -0.4358 -0.4097)
+      :time 6000.0
+      :fov 13922.667
       )
     (new 'static 'burning-bush-get-on-info ;; index 2
       :trans (new 'static 'vector :x 5819480.5 :y 388060.38 :z 1678595.2 :w 1.0)
@@ -1009,13 +1009,13 @@
       :time 9000.0
       :fov 10922.667
       )
-    (new 'static 'burning-bush-get-on-info ;; index 5
-      :trans (new 'static 'vector :x 5470401.5 :y 51780.402 :z 7791442.5 :w 1.0)
+    (new 'static 'burning-bush-get-on-info ;; index 5 (des-burning-bush-6 / desc-2 / desert-bbush-get-to-6)
+      :trans (new 'static 'vector :x (meters 870.8756) :y (meters 100.6996) :z (meters 1641.1400) :w 1.0)
       :quat (new 'static 'quaternion :y 0.8257 :z 0.0015 :w 0.5639)
-      :camera-trans (new 'static 'vector :x 5550344.5 :y 55626.137 :z 7814714.0 :w 1.0)
-      :camera-rot (new 'static 'array float 9 -0.2121 0.0 0.9772 -0.0007 0.9999 -0.0001 -0.9772 -0.0007 -0.2121)
-      :time 3900.0
-      :fov 10922.667
+      :camera-trans (new 'static 'vector :x (meters 885.2871) :y (meters 103.7595) :z (meters 1638.7839) :w 1.0)
+      :camera-rot (new 'static 'array float 9 -0.2180 0.0000 0.9759 -0.2498 0.9666 -0.0558 -0.9434 -0.2559 -0.2107)
+      :time 5000.0
+      :fov 14922.667
       )
     (new 'static 'burning-bush-get-on-info ;; index 6
       :trans (new 'static 'vector :x 2951720.2 :y 185922.36 :z 12151224.0 :w 1.0)

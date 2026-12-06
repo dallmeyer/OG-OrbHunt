@@ -6,7 +6,7 @@ import json
 from jsmin import jsmin
 
 root = "C:/Users/matt/Documents/Projects/OG-OrbHunt/custom_assets/jak3/levels"
-root = "C:/Users/Matt/Projects/OG-OrbHunt/custom_assets/jak3/levels/"
+# root = "C:/Users/Matt/Projects/OG-OrbHunt/custom_assets/jak3/levels/"
 
 expected = {
     'orbs-rubblea': {'barg': 41},
@@ -96,7 +96,7 @@ expected = {
     'orbs-factoryb': {'barg': 97},
     'orbs-factoryc': {'barg': 69},
     'orbs-desert': {'barg': 1},
-    'orbs-desertd': {'barg': 7, 'TheGuy': 1},
+    'orbs-desertd': {'barg': 10, 'TheGuy': 1},
     'orbs-desertb': {'barg': 41, 'TheGuy': 2},
     'orbs-deserta': {'barg': 6, 'blahpy': 6},
     'orbs-desertf': {'barg': 8},

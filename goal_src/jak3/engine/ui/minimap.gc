@@ -433,7 +433,7 @@
                                  :color (new 'static 'rgba :r #x80 :g #x80 :b #x80 :a #x80)
                                  )
                                (new 'static 'minimap-class-node
-                                 :default-position (new 'static 'vector :x 3550003.2 :y 321126.4 :z 5485773.0 :w 1.0)
+                                 :default-position (new 'static 'vector :x (meters 981.9489) :y (meters 100.4373) :z (meters 1629.9896) :w 1.0)
                                  :flags (minimap-flag bigmap local-only desert)
                                  :name "bbush-desc"
                                  :icon-xy (new 'static 'vector2ub :data (new 'static 'array uint8 2 #x1 #x0))
@@ -465,7 +465,7 @@
                                  :color (new 'static 'rgba :r #x80 :g #x80 :b #x80 :a #x80)
                                  )
                                (new 'static 'minimap-class-node
-                                 :default-position (new 'static 'vector :x 6352077.0 :y 331366.4 :z 7294976.0 :w 1.0)
+                                 :default-position (new 'static 'vector :x (meters 473.9263) :y (meters 64.3400) :z (meters 1311.2752) :w 1.0)
                                  :flags (minimap-flag bigmap local-only desert)
                                  :name "bbush-desc-2"
                                  :icon-xy (new 'static 'vector2ub :data (new 'static 'array uint8 2 #x1 #x0))
