@@ -621,6 +621,10 @@
       (logior! (-> this draw status) (draw-control-status no-draw)) ;; hide real warp gate
       (set! (-> this continue) (get-continue-by-name *game-info* "intpalrf-warp"))
       )
+    (("ctyport-warp-gate-02") ;; ctyport -> intpalrf
+      (logior! (-> this draw status) (draw-control-status no-draw)) ;; hide real warp gate
+      (set! (-> this continue) (get-continue-by-name *game-info* "sewo-exit-reverse"))
+      )
     (("ctyport-air-train-01") ;; ctyport -> intpalrf
       ;; (logclear! (-> this draw status) (draw-control-status no-draw)) ;; show air-train
       (set! (-> this continue) #f)
@@ -749,7 +753,7 @@
             (set! (-> gp-0 flags) (font-flags shadow kerning large))
             (print-game-text
               (case-str (-> self name)
-                (("factoryb-warp-gate-2" "mhcityb-warp-gate-1") ;; factoryb -> lfacrm2 / mhcityb -> sewj
+                (("factoryb-warp-gate-2" "mhcityb-warp-gate-1" "ctyport-warp-gate-02" "ctygenb-warp-gate-1") ;; factoryb -> lfacrm2 / mhcityb -> sewj / ctyport -> sewo / ctygenb -> minee
                   "Press ~Y~22L<~Z~Y~26L;~Z~Y~1L>~Z~Y~23L[~Z~+26H to enter."
                   )
                 (("lfacrm2-warp-gate-1") ;; lfacrm2 -> factoryb
@@ -896,6 +900,9 @@
         ;; skip target-warp-out, just go to continue
         )
       (("ctyport-warp-gate-01") ;; ctyport -> intpalrf
+        ;; skip target-warp-out, just go to continue
+        )
+      (("ctyport-warp-gate-02") ;; ctyport -> sewo
         ;; skip target-warp-out, just go to continue
         )
       (("intpalrf-warp-gate-01") ;; intpalrf -> ctyport

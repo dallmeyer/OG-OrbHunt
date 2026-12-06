@@ -8301,6 +8301,7 @@
             :reset #f
             :suck-death-count #xa5
             :command-index #x2b
+            :command-count #x1 ;; orbhunt: give dark-smack since we dont complete destroy-darkeco task
             :description (text-id progress-missions-sewer-kg-met)
             :faction-commands '()
             )

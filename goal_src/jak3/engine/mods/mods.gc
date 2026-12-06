@@ -2090,7 +2090,7 @@
                           (set! *mini-bigmap-toggle-time* (get-current-time))
                           (true! *show-mini-bigmap*)
                           (process-entity-status! s (entity-perm-status bit-15) #t)  ;; overload this bit for crate orbs
-                          (sound-play "gem-spawn" :pitch -0.5)
+                          (sound-play "special-pickup" :pitch -0.75)
                           )
                         )
                       )
@@ -3019,8 +3019,6 @@
 (defun generic-post-init ()
   ;; try give vehicle
   (cond
-    ((nonzero? (-> *tmp-continue-point* vehicle-type))
-      (send-event *target* 'change-mode 'pilot #f (-> *tmp-continue-point* vehicle-type) #t))
     ((logtest? (-> *tmp-continue-point* flags) (continue-flags flut))
       (send-event *target* 'change-mode 'flut #f))
     )
@@ -3164,8 +3162,10 @@
             (vector-copy! (-> *tmp-continue-point* camera-trans) (-> *camera-combiner* trans))
             (camera-rot-copy! *tmp-continue-point* (-> *camera-combiner* inv-camera-rot))
 
+            (logclear! (-> *tmp-continue-point* flags) (continue-flags race))
             (set! (-> *tmp-continue-point* vehicle-type) 0)
             (when (focus-test? *target* pilot)
+              (logior! (-> *tmp-continue-point* flags) (continue-flags race))
               (set! (-> *tmp-continue-point* vehicle-type) (the-as uint (-> *game-info* current-vehicle)))
               )
 

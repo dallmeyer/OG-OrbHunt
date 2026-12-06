@@ -291,9 +291,8 @@
 
 (defmethod want-cross-airlock? ((this com-airlock))
   (case-str (-> this name)
-    (("factoryb-cty-door-1" "lfacrm2-cty-door-1" "com-airlock-outer-mhcity-3") ;; factoryb <-> lfacrm2 keep open when manually opened
-      (if (= (-> this state name) 'open)
-        (return #t))
+    (("factoryb-cty-door-1" "lfacrm2-cty-door-1") ;; factoryb <-> lfacrm2 keep open when manually opened
+      (return (= (-> this state name) 'open))
       )
     )
   (local-vars (a0-22 entity-actor))
@@ -672,6 +671,15 @@
                         (('com-airlock-inner-117)
                           (script-eval '(want-load 'minee 'mined))
                           )
+                        (('com-airlock-outer-51)
+                          (script-eval '(want-load 'sewa 'sewo 'sewn))
+                          )
+                        (('com-airlock-outer-59)
+                          (script-eval '(want-load 'ctywide-ff 'ctyport 'sewa))
+                          )
+                        (('com-airlock-outer-mhcity-3)
+                          (script-eval '(want-load 'ctywide-mh 'mhcityb 'sewa))
+                          )
                         )
                       (destination-loaded? self #f)
                       )
@@ -859,7 +867,13 @@
     (if (logtest? (-> self draw status) (draw-control-status on-screen))
         (set! (-> self visible-move?) #t)
         )
-    (if (not (want-cross-airlock? self))
+    (when (not (want-cross-airlock? self))
+        ;; hack instead of adding res lump for on-deactivate
+        (case (-> self name) :comp name=  
+          (('com-airlock-outer-mhcity-3)
+            (script-eval '(want-load 'ctywide-mh 'mhcityb 'towera))
+            )
+          )
         (go-virtual close #f)
         )
     (when (logtest? (-> self mask) (process-mask sleep-code))

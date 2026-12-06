@@ -294,13 +294,15 @@
 (defun side-mish-active? ()
   (let ((tm (process-by-type task-manager *active-pool*)))
     (when tm
-      (dbg-format 0 "side-mish? task manager ~A~%" (-> tm type symbol))
       (case (-> tm type symbol) :comp name=
         (('task-manager-desert-interceptors-attack 'gungame-task-manager 'task-manager-wascity-gungame 'task-manager-destroy-darkeco 'oasis-defense-intro-manager)
-          (return #f)
-          )
+          (return #f))
+        (('task-manager)
+          (when (name= (-> tm name) 'city-destroy-darkeco-introduction)
+            (return #f)))
         )
       (set-g-time! *last-side-mish-time*)
+      ;; (format 0 "side-mish active task manager ~A ~A ~A~%" (-> tm name) tm (-> tm type symbol))
       (return #t)
       )
     )

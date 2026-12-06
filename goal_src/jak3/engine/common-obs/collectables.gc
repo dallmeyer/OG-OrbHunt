@@ -379,9 +379,7 @@
     (if (nonzero? (-> this draw))
         (ja-post)
         )
-    ;; orb hunt - dont spawn particles for fuel cell in pending
-    (if (and (nonzero? s5-0)
-             (not (name= (-> this state name) 'pending)))
+    (if (nonzero? s5-0)
         (spawn s5-0 (-> s4-0 world-sphere))
         )
     )
@@ -1489,11 +1487,14 @@
   (let ((a0-7 (-> this part))
         (a1-1 (-> this root root-prim prim-core))
         )
-    (if (and (nonzero? a0-7) (not (name= (-> this state name) 'pending)) (-> *mod-settings* skill-starburst?)
+    (if (and (nonzero? a0-7) (not (= (-> this type) fuel-cell)) (-> *mod-settings* skill-starburst?)
+             (not (logtest? (-> this draw status) (draw-control-status no-draw-bounds)))
              (not (logtest? (-> this entity extra perm status) (entity-perm-status complete))) ;; no glow for ghosts
              )
-        (spawn a0-7 (-> a1-1 world-sphere))
-        )
+        (spawn a0-7 (-> a1-1 world-sphere)))
+    (when (and (nonzero? a0-7) (= (-> this type) fuel-cell) ;; show starburst unless hidden
+               (not (logtest? (-> this draw status) (draw-control-status no-draw-bounds))))
+        (spawn a0-7 (-> a1-1 world-sphere)))
     )
   (ja-post)
   (none)
@@ -1975,37 +1976,37 @@
       ;; (format 0 "parent check ~A~%" (-> par type symbol))
       (case (-> par type symbol) :comp name=
         (('skill-crate 'market-crate 'wascity-market-crate 'crate 'wascity-market-sack-a 'market-sack-a 'market-basket-a 'wascity-market-basket-a 'wascity-market-sack-b 'market-sack-b 'market-basket-b 'wascity-market-basket-b 'urn-a 'urn-b 'urn-c)
-          (format 0 "parent increment by ~D~%" (the int (-> self pickup-amount)))
-          (increment-skill-per-level (-> (the process-drawable par) entity) (the int (-> self pickup-amount)))
+          (format 0 "parent increment by ~D~%" (the int (-> self fact pickup-amount)))
+          (increment-skill-per-level (-> (the process-drawable par) entity) (the int (-> self fact pickup-amount)))
           )
         (('gungame-mgr-1 'gungame-mgr-2 'gungame-mgr-3 'gungame-mgr-4 'gungame-mgr-rnc)
-          (format 0 "gungame increment by ~D~%" (the int (-> self pickup-amount)))
-          (+! (-> *game-info* skill-per-level 19) (the int (-> self pickup-amount)))
+          (format 0 "gungame increment by ~D~%" (the int (-> self fact pickup-amount)))
+          (+! (-> *game-info* skill-per-level 19) (the int (-> self fact pickup-amount)))
           (true! *orb-count-updated?*)
           )
         (('power-game)
-          (format 0 "power-game increment by ~D~%" (the int (-> self pickup-amount)))
-          (+! (-> *game-info* skill-per-level 42) (the int (-> self pickup-amount)))
+          (format 0 "power-game increment by ~D~%" (the int (-> self fact pickup-amount)))
+          (+! (-> *game-info* skill-per-level 42) (the int (-> self fact pickup-amount)))
           (true! *orb-count-updated?*)
           )
         (('task-manager-ctywide-bbush-get-to)
           (let ((get-to-idx (-> (the task-manager par) info index)))
-            (format 0 "ctywide-bbush-get-to (index ~D) increment by ~D~%" get-to-idx (the int (-> self pickup-amount)))
+            (format 0 "ctywide-bbush-get-to (index ~D) increment by ~D~%" get-to-idx (the int (-> self fact pickup-amount)))
             (case get-to-idx
               ((0 2 3 4) ;; ctygenb
-                (+! (-> *game-info* skill-per-level 25) (the int (-> self pickup-amount))))
+                (+! (-> *game-info* skill-per-level 25) (the int (-> self fact pickup-amount))))
               ((1 5) ;; ctyslumb
-                (+! (-> *game-info* skill-per-level 40) (the int (-> self pickup-amount))))
+                (+! (-> *game-info* skill-per-level 40) (the int (-> self fact pickup-amount))))
               ((6 7) ;; ctyslumc
-                (+! (-> *game-info* skill-per-level 39) (the int (-> self pickup-amount))))
+                (+! (-> *game-info* skill-per-level 39) (the int (-> self fact pickup-amount))))
               ((8 9) ;; ctysluma
-                (+! (-> *game-info* skill-per-level 59) (the int (-> self pickup-amount))))
+                (+! (-> *game-info* skill-per-level 59) (the int (-> self fact pickup-amount))))
               ((10 11) ;; ctyindb
-                (+! (-> *game-info* skill-per-level 23) (the int (-> self pickup-amount))))
+                (+! (-> *game-info* skill-per-level 23) (the int (-> self fact pickup-amount))))
               ((12 13 14) ;; ctyinda
-                (+! (-> *game-info* skill-per-level 24) (the int (-> self pickup-amount))))
+                (+! (-> *game-info* skill-per-level 24) (the int (-> self fact pickup-amount))))
               ((15 16 17 18) ;; ctyport
-                (+! (-> *game-info* skill-per-level 43) (the int (-> self pickup-amount))))
+                (+! (-> *game-info* skill-per-level 43) (the int (-> self fact pickup-amount))))
               (else
                 (format 0 "UNHANDLED ctywide-bbush-get-to index ~D~%" get-to-idx)
                 )
@@ -2015,10 +2016,10 @@
         (('task-manager-desert-bbush-get-to)
           ;; TODO
           (let ((get-to-idx (-> (the task-manager par) info index)))
-            (format 0 "desert-bbush-get-to (index ~D) increment by ~D~%" get-to-idx (the int (-> self pickup-amount)))
+            (format 0 "desert-bbush-get-to (index ~D) increment by ~D~%" get-to-idx (the int (-> self fact pickup-amount)))
             (case get-to-idx
               ;; ((0 2 3 4) ;; ctygenb
-              ;;   (+! (-> *game-info* skill-per-level 25) (the int (-> self pickup-amount))))
+              ;;   (+! (-> *game-info* skill-per-level 25) (the int (-> self fact pickup-amount))))
               (else
                 (format 0 "UNHANDLED desert-bbush-get-to index ~D~%" get-to-idx)
                 )
@@ -2029,8 +2030,8 @@
         (else
           (cond
             ((-> self entity)
-              (format 0 "other ~A increment by ~D~%" (-> par type symbol) (the int (-> self pickup-amount)))
-              (increment-skill-per-level (-> self entity) (the int (-> self pickup-amount)))
+              (format 0 "other ~A increment by ~D~%" (-> par type symbol) (the int (-> self fact pickup-amount)))
+              (increment-skill-per-level (-> self entity) (the int (-> self fact pickup-amount)))
               )
             (else
               (format 0 "unknown increment ~A with no entity~%" (-> par type symbol))
@@ -2118,19 +2119,6 @@
                )
           (go-virtual fade)
           )
-      
-      ;; og-orbhunt
-      (with-pc
-        (cond
-          ((and (-> *mod-settings* skill-starburst?) 
-                (not (logtest? (-> self entity extra perm status) (entity-perm-status complete))) ;; no glow for ghosts
-                (= (-> self type) skill) ;; no onin-brain particles crash
-                )
-            (spawn (-> self part) (-> self root trans)))
-          ((nonzero? (-> self part)) ;; skill-starburst? is off but we have particles, kill em
-            (kill-particles (-> self part)))
-          )
-        )
       (common-post self)
       (suspend)
       )
@@ -2602,7 +2590,7 @@
         )
       )
     )
-  (set! (-> this part) (create-launch-control (-> *part-group-id-table* 1560) this))
+  (set! (-> this part) (create-launch-control group-fuel-cell-starburst this))
   (set-vector! (-> this draw color-mult) 0.8 0.8 0.8 1.0)
   (set-vector! (-> this draw color-emissive) 0.2 0.2 0.2 1.0)
   0

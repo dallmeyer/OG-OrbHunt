@@ -139,6 +139,37 @@
       "lump": {
         "name":"desertd-skill-08"
       }
+    },
+    {
+      "trans": [ 2190.9245, 45.2681, 1526.8613], // rock wall behind invis wall right/north of waterfall, dune hopper launch eject from hill on right 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 2190.9245, 45.2681, 1526.8613, 10],
+      "lump": {
+        "name":"desert-skill-09",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ 2178.8103, 63.8585, 1546.2553], // up on rock wall behind invis wall right/north of waterfall, abah from ^
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 2178.8103, 63.8585, 1546.2553, 10],
+      "lump": {
+        "name":"desert-skill-10"
+      }
+    },
+    {
+      "trans": [ 2166.8666, 17.5515, 1553.1116], // in corner on right side of waterfall, behind invis wall, follow and drop down from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 2166.8666, 17.5515, 1553.1116, 10],
+      "lump": {
+        "name":"desert-skill-11"
+      }
     }//,
 
   ]

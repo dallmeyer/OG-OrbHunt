@@ -83,7 +83,7 @@
     :flags #x68
     :object-type (traffic-type civilian-car-a)
     :guard-type #xb
-    :vehicle-type (vehicle-type-u8 vt27)
+    :vehicle-type (vehicle-type-u8 h-car-a)
     :transmission (new 'static 'vehicle-transmission-info :gear-count 1)
     :handling (new 'static 'vehicle-handling-info
       :max-engine-thrust (meters 39)
@@ -468,7 +468,7 @@
     :flags #x68
     :object-type (traffic-type civilian-car-b)
     :guard-type #xb
-    :vehicle-type (vehicle-type-u8 vt27)
+    :vehicle-type (vehicle-type-u8 h-car-b)
     :transmission (new 'static 'vehicle-transmission-info :gear-count 1)
     :handling (new 'static 'vehicle-handling-info
       :max-engine-thrust (meters 40)
@@ -847,7 +847,7 @@
     :flags #x68
     :object-type (traffic-type civilian-car-c)
     :guard-type #xb
-    :vehicle-type (vehicle-type-u8 vt27)
+    :vehicle-type (vehicle-type-u8 h-car-c)
     :transmission (new 'static 'vehicle-transmission-info :gear-count 1)
     :handling (new 'static 'vehicle-handling-info
       :max-engine-thrust (meters 35)

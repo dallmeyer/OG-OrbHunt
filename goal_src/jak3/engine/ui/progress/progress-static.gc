@@ -450,26 +450,60 @@
 (define *warp-options* (progress-new-generic-scrolling-page (text-id progress-warp-to)
     (new 'static 'menu-generic-confirm-option
       :name (text-id progress-warp-spargus)
+      ;; :should-disable? (lambda () (not (pc-current-controller-has-led?))) ;; start in spargus, always available
       :on-confirm (lambda ((val symbol))
         (when val
-          (initialize! *game-info* 'dead (the-as game-save #f) "wascity-start" (the-as resetter-spec #f)))))
+          (initialize! *game-info* 'dead (the-as game-save #f) "wasdoors-city-2" (the-as resetter-spec #f)))))
     (new 'static 'menu-generic-confirm-option
       :name (text-id progress-warp-temple)
+      :should-disable? (lambda () 
+        (and
+          (zero? (-> *game-info* skill-per-level 33)) ;; templeb
+          (zero? (-> *game-info* skill-per-level 34)) ;; templea
+          (zero? (-> *game-info* skill-per-level 35)) ;; templex
+          (zero? (-> *game-info* skill-per-level 36)) ;; templec
+          (zero? (-> *game-info* skill-per-level 37)) ;; templed
+          (not (and *debug-segment* (cpad-hold? 0 l3))) ;; debug bypass
+          )
+        )
       :on-confirm (lambda ((val symbol))
         (when val
           (initialize! *game-info* 'dead (the-as game-save #f) "templex-start" (the-as resetter-spec #f)))))
     (new 'static 'menu-generic-confirm-option
       :name (text-id progress-warp-hiphog)
+      :should-disable? (lambda () 
+        (and
+          (zero? (-> *game-info* skill-per-level 38)) ;; hiphog
+          (zero? (-> *game-info* skill-per-level 43)) ;; ctyport
+          (zero? (-> *game-info* skill-per-level 19)) ;; gungame
+          (not (and *debug-segment* (cpad-hold? 0 l3))) ;; debug bypass
+          )
+        )
       :on-confirm (lambda ((val symbol))
         (when val
           (initialize! *game-info* 'dead (the-as game-save #f) "hiphog-start" (the-as resetter-spec #f)))))
     (new 'static 'menu-generic-confirm-option
       :name (text-id progress-warp-onintent)
+      :should-disable? (lambda () 
+        (and
+          (zero? (-> *game-info* skill-per-level 41)) ;; onintent
+          (zero? (-> *game-info* skill-per-level 59)) ;; ctysluma
+          (not (and *debug-segment* (cpad-hold? 0 l3))) ;; debug bypass
+          )
+        )
       :on-confirm (lambda ((val symbol))
         (when val
           (initialize! *game-info* 'dead (the-as game-save #f) "onintent-start" (the-as resetter-spec #f)))))
     (new 'static 'menu-generic-confirm-option
       :name (text-id progress-warp-freehq)
+      :should-disable? (lambda () 
+        (and
+          (zero? (-> *game-info* skill-per-level 14)) ;; freehq
+          (zero? (-> *game-info* skill-per-level 15)) ;; lfacrm1
+          (zero? (-> *game-info* skill-per-level 39)) ;; ctyslumc
+          (not (and *debug-segment* (cpad-hold? 0 l3))) ;; debug bypass
+          )
+        )
       :on-confirm (lambda ((val symbol))
         (when val
           (initialize! *game-info* 'dead (the-as game-save #f) "ctyslumc-freehq-exit" (the-as resetter-spec #f)))))

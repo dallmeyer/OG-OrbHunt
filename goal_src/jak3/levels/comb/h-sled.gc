@@ -475,7 +475,7 @@
     :flags #x4009
     :object-type (traffic-type civilian-car-a)
     :guard-type #xb
-    :vehicle-type (vehicle-type-u8 vt27)
+    :vehicle-type (vehicle-type-u8 h-sled)
     :transmission (new 'static 'vehicle-transmission-info :gear-count 1)
     :handling (new 'static 'vehicle-handling-info
       :max-engine-thrust (meters 50)

@@ -97,7 +97,7 @@
     :flags #x70
     :object-type (traffic-type civilian-bike-a)
     :guard-type #xb
-    :vehicle-type (vehicle-type-u8 vt27)
+    :vehicle-type (vehicle-type-u8 h-bike-a)
     :transmission (new 'static 'vehicle-transmission-info :gear-count 1)
     :handling (new 'static 'vehicle-handling-info
       :max-engine-thrust (meters 50)
@@ -438,7 +438,7 @@
     :flags #x70
     :object-type (traffic-type civilian-bike-b)
     :guard-type #xb
-    :vehicle-type (vehicle-type-u8 vt27)
+    :vehicle-type (vehicle-type-u8 h-bike-b)
     :transmission (new 'static 'vehicle-transmission-info :gear-count 1)
     :handling (new 'static 'vehicle-handling-info
       :max-engine-thrust (meters 50)
@@ -781,7 +781,7 @@
     :flags #x70
     :object-type (traffic-type civilian-bike-c)
     :guard-type #xb
-    :vehicle-type (vehicle-type-u8 vt27)
+    :vehicle-type (vehicle-type-u8 h-bike-c)
     :transmission (new 'static 'vehicle-transmission-info :gear-count 1)
     :handling (new 'static 'vehicle-handling-info
       :max-engine-thrust (meters 50)
@@ -1124,7 +1124,7 @@
     :flags #x70
     :object-type (traffic-type bike-d)
     :guard-type #xb
-    :vehicle-type (vehicle-type-u8 vt27)
+    :vehicle-type (vehicle-type-u8 h-bike-d)
     :transmission (new 'static 'vehicle-transmission-info :gear-count 1)
     :handling (new 'static 'vehicle-handling-info
       :max-engine-thrust (meters 50)

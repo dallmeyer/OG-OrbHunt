@@ -8783,6 +8783,24 @@
                      )
                    :want-sound (new 'static 'array symbol 3 'sewer7 'sewer8 'sewer9)
                    )
+                 (new 'static 'continue-point
+                   :name "sewo-exit-reverse"
+                   :level 'sewo
+                   :flags (continue-flags no-auto)
+                   :trans (new 'static 'vector :x (meters -532.2757) :y (meters -130.6747) :z (meters -194.7887) :w 1.0)
+                   :camera-trans (new 'static 'vector :x (meters -539.8126) :y (meters -126.5185) :z (meters -190.3004) :w 1.0)
+                   :quat (new 'static 'vector4h :data (new 'static 'array int16 4 6 -32635 -13 -2932))
+                   :camera-rot (new 'static 'array int16 9 -17440 0 -27740 4724 32288 -2970 27334 -5580 -17185)
+                   :on-goto #f
+                   :vis-nick 'sewo
+                   :vehicle-type #x1b
+                   :want-count 2
+                   :want (new 'static 'inline-array level-buffer-state-small 2
+                     (new 'static 'level-buffer-state-small :name 'sewa :display? 'display)
+                     (new 'static 'level-buffer-state-small :name 'sewo :display? 'display)
+                     )
+                   :want-sound (new 'static 'array symbol 3 'sewer7 'sewer8 'sewer9)
+                   )
                  )
                :callback-list '((35 . sewo-activate) (23 . init-mood-sewb))
                :borrow (new 'static 'level-borrow-info
@@ -10590,6 +10608,26 @@
                        :camera-trans (new 'static 'vector :x 9281600.0 :y 149347.94 :z 632856.2 :w 1.0)
                        :quat (new 'static 'vector4h :data (new 'static 'array int16 4 0 #xc46 0 #x7f64))
                        :camera-rot (new 'static 'array int16 9 #x7fd7 0 -1595 #xbe #x7f0c #xf6c #x62e -3954 #x7ee8)
+                       :on-goto #f
+                       :vis-nick 'wasdoors
+                       :vehicle-type #x1b
+                       :want-count 4
+                       :want (new 'static 'inline-array level-buffer-state-small 4
+                         (new 'static 'level-buffer-state-small :name 'wasall :display? 'special)
+                         (new 'static 'level-buffer-state-small :name 'waswide :display? 'display)
+                         (new 'static 'level-buffer-state-small :name 'wasdoors :display? 'display)
+                         (new 'static 'level-buffer-state-small :name 'wascitya :display? 'display)
+                         )
+                       :want-sound (new 'static 'array symbol 3 'wasall1 'wascity1 'desert1)
+                       )
+                      (new 'static 'continue-point
+                       :name "wasdoors-city-2"
+                       :level 'wasdoors
+                       :flags (continue-flags no-auto)
+                       :trans (new 'static 'vector :x (meters 2262.5014) :y (meters 30.9150) :z (meters 149.5642) :w 1.0)
+                       :camera-trans (new 'static 'vector :x (meters 2261.0173) :y (meters 35.3855) :z (meters 139.7198) :w 1.0)
+                       :quat (new 'static 'vector4h :data (new 'static 'array int16 4 0 -2840 0 -32643))
+                       :camera-rot (new 'static 'array int16 9 32406 0 -4849 706 32417 4717 4798 -4770 32060)
                        :on-goto #f
                        :vis-nick 'wasdoors
                        :vehicle-type #x1b
