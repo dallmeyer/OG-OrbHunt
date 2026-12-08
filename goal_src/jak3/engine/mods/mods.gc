@@ -1681,7 +1681,24 @@
   (none)
   )
 
+(declare-type task-manager-destroy-darkeco task-manager)
+(define-extern get-dark-eco-orb (function task-manager-destroy-darkeco int process))
 (defun skill-alt-actor-check? ((skill collectable) (for-pickup? symbol))
+  (let ((deo-index (res-lump-value (-> skill entity) 'dark-eco-orb int32 :time -1000000000.0)))
+    (when (nonzero? deo-index)
+      (let* ((tm (the task-manager-destroy-darkeco (process-by-type-exact 'task-manager-destroy-darkeco *active-pool*)))
+             (deo (if tm (get-dark-eco-orb tm deo-index))))
+        (when (not tm)
+          (return #f)) ;; still loading maybe, it should be here
+        (when (and deo (name= (-> deo state name) 'active))
+          ;; deo still active, hide/nopickup
+          (return #f))
+        ;; visible for a bit before pickup
+        (when (and for-pickup? (not (time-elapsed? (-> skill state-time) (seconds 0.5))))
+          (return #f))
+        )
+      )
+    )
   (let ((alt-actor (entity-actor-lookup (-> skill entity) 'alt-actor 0)))
     (when (and alt-actor (-> alt-actor extra process))
       (when (and for-pickup? ;; visibility check would skip this
@@ -2884,12 +2901,12 @@
       
       ;; show bug report level info
       (true! *display-bug-report*)
-      ;; (when (cpad-hold? 0 start)
-      ;;   ;; mark game won and give cheats
-      ;;   (task-close! "city-win-introduction")
-      ;;   )
+      (when (cpad-hold? 0 start)
+        ;; mark game won and give cheats
+        (task-close! "city-win-introduction")
+        (logior! (-> *pc-settings* cheats) (pc-cheats city-peace desert-peace))
+        )
       (logior! (-> *game-info* secrets) (game-secrets endless-dark endless-light invulnerable endless-ammo board-fast vehicle-hit-points unlimited-turbos board-faster))
-      (logior! (-> *pc-settings* cheats) (pc-cheats city-peace desert-peace))
       (+! (-> *game-info* gem) 100)
       )
     )

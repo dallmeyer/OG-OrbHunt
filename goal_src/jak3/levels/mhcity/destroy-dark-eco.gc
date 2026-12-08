@@ -176,6 +176,7 @@
    (shock-sound       sound-id)
    (plasma-sound      sound-id)
    (shock-spawn-time  time-frame)
+   (index             uint32)
    )
   (:state-methods
     active
@@ -627,7 +628,8 @@
   (call-parent-method this offset)
   )
 
-(defbehavior dark-eco-orb-init-by-other dark-eco-orb ((arg0 entity-actor))
+(defbehavior dark-eco-orb-init-by-other dark-eco-orb ((arg0 entity-actor) (index int))
+  (set! (-> self index) index)
   (set! (-> self level) (level-get *level* 'lctydest))
   (let ((s5-0 (new 'process 'collide-shape-moving self (collide-list-enum usually-hit-by-player))))
     (set! (-> s5-0 dynam) (copy *standard-dynamics* 'process))
@@ -676,7 +678,8 @@
   (go-virtual active)
   )
 
-(defbehavior dark-eco-orb-init-by-other-pos-scale dark-eco-orb ((arg0 vector) (arg1 float))
+(defbehavior dark-eco-orb-init-by-other-pos-scale dark-eco-orb ((arg0 vector) (arg1 float) (index int))
+  (set! (-> self index) index)
   (set! (-> self level) (level-get *level* 'lctydest))
   (let ((s4-0 (new 'process 'collide-shape-moving self (collide-list-enum usually-hit-by-player))))
     (set! (-> s4-0 dynam) (copy *standard-dynamics* 'process))
@@ -974,8 +977,19 @@
    (counter            uint32)
    (initial-orb        handle)
    )
-  )
+)
 
+(defun get-dark-eco-orb ((this task-manager-destroy-darkeco) (index int))
+  (case index
+    ((-1)
+      (if (nonzero? (-> this initial-orb))
+        (return (handle->process (-> this initial-orb)))))
+    ((1 2 3 4 5)
+      (if (nonzero? (-> this orb-handles (- index 1)))
+        (return (handle->process (-> this orb-handles (- index 1))))))
+    )
+  (the-as process #f)
+  )
 
 (defmethod set-time-limit ((this task-manager-destroy-darkeco))
   (let ((a0-2 (entity-by-name "tmanager-7")))
@@ -1052,7 +1066,7 @@
                         (let ((t9-7 (method-of-type dark-eco-orb activate)))
                           (t9-7 (the-as dark-eco-orb s5-1) this "dark-eco-orb" (the-as pointer #x70004000))
                           )
-                        (run-now-in-process s5-1 dark-eco-orb-init-by-other-pos-scale *initial-orb-pos* #x3f800000)
+                        (run-now-in-process s5-1 dark-eco-orb-init-by-other-pos-scale *initial-orb-pos* #x3f800000 -1)
                         (-> s5-1 ppointer)
                         )
                       0
@@ -1124,7 +1138,7 @@
                       )
                 (if (not (-> this orb-handles s5-4))
                     (set! (-> this orb-handles s5-4)
-                          (ppointer->handle (process-spawn dark-eco-orb (-> s4-3 actor) :name "dark-eco-orb" :to this))
+                          (ppointer->handle (process-spawn dark-eco-orb (-> s4-3 actor) (+ s5-4 1) :name "dark-eco-orb" :to this))
                           )
                     )
                 )

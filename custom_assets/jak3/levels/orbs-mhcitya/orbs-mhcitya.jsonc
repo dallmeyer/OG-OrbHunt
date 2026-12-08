@@ -205,6 +205,50 @@
         "alt-actor": "mhcity-vein-writhing-large-27"
       }
     },
+    {
+      "trans": [ -24.8644, 30.1066, 929.4830 ], // inside third (from sewers) dark eco orb
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -24.8644, 30.1066, 929.4830 , 10],
+      "lump": {
+        "name":"mhcitya-skill-13",
+        "dark-eco-orb": ["int32", 3]
+      }
+    },
+    {
+      "trans": [ -168.8473, 30.1431, 1154.8012], // inside fourth (from sewers) dark eco orb
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -168.8473, 30.1431, 1154.8012, 10],
+      "lump": {
+        "name":"mhcitya-skill-14",
+        "dark-eco-orb": ["int32", 4]
+      }
+    },
+    {
+      "trans": [ -320.2570, 28.8864, 1067.3359], // inside fifth (from sewers) dark eco orb
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -320.2570, 28.8864, 1067.3359, 10],
+      "lump": {
+        "name":"mhcitya-skill-15",
+        "dark-eco-orb": ["int32", 5]
+      }
+    },
+    {
+      "trans": [ -379.0000, 10.3200, 1184.0000], // inside final (from sewers) dark eco orb
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -379.0000, 10.3200, 1184.0000, 10],
+      "lump": {
+        "name":"mhcitya-skill-16",
+        "dark-eco-orb": ["int32", -1]
+      }
+    },
 
     // hover orbs
 

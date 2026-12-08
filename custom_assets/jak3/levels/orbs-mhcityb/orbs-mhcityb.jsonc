@@ -97,6 +97,28 @@
       "lump": {
         "name":"mhcityb-skill-03"
       }
+    },
+    {
+      "trans": [ -352.4468, 16.3767, 662.9403], // inside first (from sewers) dark eco orb
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -352.4468, 16.3767, 662.9403, 10],
+      "lump": {
+        "name":"mhcityb-skill-04",
+        "dark-eco-orb": ["int32", 1]
+      }
+    },
+    {
+      "trans": [ -103.9104, 27.5662, 753.7940], // inside second (from sewers) dark eco orb
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -103.9104, 27.5662, 753.7940, 10],
+      "lump": {
+        "name":"mhcityb-skill-05",
+        "dark-eco-orb": ["int32", 2]
+      }
     }//,
 
   ]

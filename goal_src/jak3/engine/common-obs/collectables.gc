@@ -2104,6 +2104,9 @@
           (set-time! (-> self state-time))
           )
         (else
+          (when (logtest? (-> self draw status) (draw-control-status no-draw-bounds))
+            ;; hidden -> visible, set time for cooldowns
+            (set-time! (-> self state-time)))
           ;; passed alt-actor check, not a ghost, show orba
           (logclear! (-> self draw status) (draw-control-status no-draw-bounds))))
 
