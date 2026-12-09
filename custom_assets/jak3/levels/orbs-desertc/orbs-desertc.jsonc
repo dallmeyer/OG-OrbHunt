@@ -1152,6 +1152,48 @@
       "lump": {
         "name":"desertc-skill-106"
       }
+    },
+    {
+      "trans": [ 1037.9455, 35.9097, 1179.2277], // rocks/trees in middle slight north, mid level
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1037.9455, 35.9097, 1179.2277, 10],
+      "lump": {
+        "name":"desert-skill-107",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ 1047.5239, 56.8457, 1185.2059], // top of rocks in middle slight north, abah from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1047.5239, 56.8457, 1185.2059, 10],
+      "lump": {
+        "name":"desert-skill-108"
+      }
+    },
+    {
+      "trans": [ 882.7982, 80.3802, 1111.0345], // underneath rock slab in middle slight NW 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 882.7982, 80.3802, 1111.0345, 10],
+      "lump": {
+        "name":"desert-skill-109",
+        "bob-scale": ["float", 0.3437]
+      }
+    },
+    {
+      "trans": [ 1123.1422, 60.8622, 1265.5668], // between rocks behind tree in middle 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1123.1422, 60.8622, 1265.5668, 10],
+      "lump": {
+        "name":"desert-skill-110"
+      }
     }//,
 
   ]
