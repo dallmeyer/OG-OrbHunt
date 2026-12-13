@@ -505,6 +505,9 @@
     (case message
       (('die)
        (sound-play "judge-stop")
+       (if (-> self timer?)
+          (send-event (handle->process (-> self hud-timer)) 'hide-and-die)
+          )
        (go-virtual exit)
        )
       (('judging)

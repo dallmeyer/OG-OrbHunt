@@ -2677,6 +2677,57 @@
   ()
   )
 
+(deftype board-quickflip-goal (hud-goal)
+  ()
+  )
+
+(defmethod draw ((this board-quickflip-goal))
+  (set-hud-piece-position!
+    (-> this sprites 0)
+    (the int (+ (* -130.0 (-> this offset)) (* 65.0 (-> *video-params* relative-x-scale))))
+    70
+    )
+  ;; (format (clear (-> this strings 0 text)) "~D" (-> this values 0 current))
+  (set-as-offset-from! (the-as hud-sprite (-> this strings 0 pos)) (-> this sprites 0 pos) 0 -8)
+  (set-as-offset-from! (the-as hud-sprite (-> this strings 1 pos)) (-> this sprites 0 pos) 0 -40)
+  ((method-of-type hud draw) this)
+  0
+  (none)
+  )
+
+(defmethod update-values! ((this board-quickflip-goal))
+  ;; (set! (-> this values 0 target) (the int (-> *game-info* score)))
+  ((method-of-type hud update-values!) this)
+  0
+  (none)
+  )
+
+(defmethod init-callback ((this board-quickflip-goal))
+  (set! (-> this gui-id)
+        (add-process *gui-control* this (gui-channel hud-upper-left) (gui-action hidden) (-> this name) 81920.0 0)
+        )
+  (logior! (-> this flags) (hud-flags show))
+  (set! (-> this sprites 0 tid) (the-as texture-id (get-texture hud-scoreboard-01 level-default-minimap)))
+  (set! (-> this sprites 0 scale-x) 0.0) ;; hidden
+  (set! (-> this sprites 0 flags) (hud-sprite-flags hsf3))
+  (alloc-string-if-needed this 0)
+  (set! (-> this strings 0 scale) 0.25)
+  (set! (-> this strings 0 flags) (font-flags kerning middle large))
+  (set! (-> this strings 0 color) (font-color yellow))
+  (alloc-string-if-needed this 1)
+  (set! (-> this strings 1 scale) 0.65)
+  (set! (-> this strings 1 flags) (font-flags kerning middle large))
+  (set! (-> this strings 1 color) (font-color red))
+  (let ((s5-0 format)
+        (gp-1 (clear (-> this strings 1 text)))
+        (s4-0 "~S")
+        )
+    (format (clear *temp-string*) (lookup-text! *common-text* (text-id text-0136) #f))
+    (s5-0 gp-1 s4-0 *temp-string*)
+    )
+  0
+  (none)
+  )
 
 (deftype board-score-hud (hud-goal)
   ()
@@ -2772,14 +2823,14 @@
   (set! (-> this game-score) (game-score hoverboard))
   (set! (-> this hud-score) (the-as handle #f))
   (set! (-> this hud-goal) (the-as handle #f))
-  (if (= (-> this hud-score) #f)
-      (set! (-> this hud-score)
-            (ppointer->handle (process-spawn board-score-hud :init hud-init-by-other :name "board-score-hud" :to this))
-            )
-      )
+  ;; (if (= (-> this hud-score) #f)
+  ;;     (set! (-> this hud-score)
+  ;;           (ppointer->handle (process-spawn board-score-hud :init hud-init-by-other :name "board-score-hud" :to this))
+  ;;           )
+  ;;     )
   (if (= (-> this hud-goal) #f)
       (set! (-> this hud-goal)
-            (ppointer->handle (process-spawn hud-goal :init hud-init-by-other :name "hud-goal" :to this))
+            (ppointer->handle (process-spawn board-quickflip-goal :init hud-init-by-other :name "board-quickflip-goal" :to this))
             )
       )
   (set! (-> this roll-back-task?) #f)
@@ -2814,16 +2865,21 @@
                        a0-13
                        (cond
                          ((= v1-17 1)
-                          (text-id text-0139)
+                          (format (clear (-> (the-as hud v1-14) strings 0 text)) "Do a Quickfli~+7Vp~-7V")
+                          (text-id text-0139) ;; bronze
                           )
                          ((= v1-17 2)
-                          (text-id text-0138)
+                          (format (clear (-> (the-as hud v1-14) strings 0 text)) "Do a Double Quickfli~+7Vp~-7V")
+                          (text-id text-0138) ;; silver
                           )
                          ((= v1-17 3)
-                          (text-id text-0137)
+                          (format (clear (-> (the-as hud v1-14) strings 0 text)) "Do a Quickfli~+7Vp~-7V~%Chain (3+)")
+                          (text-id text-0137) ;; gold
                           )
                          (else
-                           (text-id text-0136)
+                           (format (clear (-> (the-as hud v1-14) strings 0 text)) "GG :)")
+                          ;;  (text-id text-0136) ;; goal
+                           (text-id text-0137) ;; gold
                            )
                          )
                        #f
@@ -2983,13 +3039,42 @@
         (format #t "last-cup: ~d~%" (-> self last-cup))
         (set! (-> self goal-cup) (+ (-> self last-cup) 1))
         (suspend)
-        (while (send-event (handle->process (the-as handle gp-1)) 'judging)
-          (set! (-> self score) (-> *game-info* score))
+        (while (and gp-1 (nonzero? gp-1) (handle->process (the-as handle gp-1)) (send-event (handle->process (the-as handle gp-1)) 'judging))
+          ;; (set! (-> self score) (-> *game-info* score))
+          (cond
+            ((not (and *target* (-> *target* board)))
+              ;; idk dont update score
+              )
+            ((or (= (-> *target* board trick-list 0) (board-tricks board-boost-quick-triple))
+                 (= (-> *target* board trick-list 1) (board-tricks board-boost-quick-triple)))
+              (set! (-> self score) 250001.0)
+              ;; end judging in a sec
+              (process-spawn-function process
+                (lambda :behavior process ((tm task-manager))
+                  (suspend-for (seconds 3.0))
+                  (send-event (process-by-type judge *active-pool*) 'die)
+                  (set! (-> *target* board process 0 fact trick-point-duration) 0)
+                  )
+                self
+                )
+              )
+            ((or (= (-> *target* board trick-list 0) (board-tricks board-boost-quick-double))
+                 (= (-> *target* board trick-list 1) (board-tricks board-boost-quick-double)))
+              (set! (-> self score) 100001.0)
+              )
+            ((or (= (-> *target* board trick-list 0) (board-tricks board-boost-quick))
+                 (= (-> *target* board trick-list 1) (board-tricks board-boost-quick)))
+              (set! (-> self score) 50001.0)
+              )
+            (else
+              ;; (format 0 "last tricks ~A ~A~%" (enum->string board-tricks (-> *target* board trick-list 0)) (enum->string board-tricks (-> *target* board trick-list 1)))
+              )
+            )
           (task-manager-bbush-board-method-33 self)
           (suspend)
           )
         )
-      (send-event (handle->process (-> self hud-score)) 'hide-and-die)
+      ;; (send-event (handle->process (-> self hud-score)) 'hide-and-die)
       (send-event (handle->process (-> self hud-goal)) 'hide-and-die)
       (task-manager-bbush-board-method-34 self (-> self score))
       (let ((a1-9 (new 'stack-no-clear 'event-message-block)))

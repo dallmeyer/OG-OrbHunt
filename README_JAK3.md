@@ -9,6 +9,8 @@ The core idea is the same as the [Jak 1 Orb Hunt](README_JAK1.md) / [Jak 2 Orb H
 
 There are now X orbs in total spread across every level in the game - and I mean every level 😎
 
+PS - Please purchase Secrets with your hard-earned Orbs, there are a few that will be quite helpful!
+
 ## Gameplay
 - Normally in Jak 3, there are certain levels or areas that you can only reach at specific points in the storyline, and cannot revisit during post-game
 - I've modified a handful of conditions throughout the game for loading levels and opening airlocks, added some new actors, and taken a few other creative liberties in changing gameplay mechanics that will allow you to travel to levels or parts of levels that would otherwise be inaccessible.
@@ -24,12 +26,13 @@ There are now X orbs in total spread across every level in the game - and I mean
 - Some orbs might be inside other... things
 - It shouldn't be possible to softlock yourself out of any orbs (though you might need to Save+Load / Restart Mission to reset things like crates)
 - You will need to work around some invisible collision/walls
-- You will need knowledge of speedrunning tech, such as dealing with slippery surfaces, extended uppercuts, boosted uppercuts, infinite jump ceilings, rocket uppercuts, proxies, Abahbounces, sliding Abahbounces, Concussor jumps, invulnerability glitches etc. You will need a solid grasp on jetboard mechanics, including things like extended frontflips, freefalling, and of course the hover glitch. I guess you could also use the Light Jak infinite flight glitch...
+- You will need knowledge of speedrunning tech, such as dealing with slippery surfaces, extended uppercuts, boosted uppercuts, infinite jump ceilings, rocket uppercuts, proxies, [Abahbounces](https://www.youtube.com/watch?v=G8fdBxKxocI), sliding Abahbounces, Concussor jumps, invulnerability glitches etc. You will need a solid grasp on jetboard mechanics, including things like extended frontflips, freefalling, maybe even some [quickflips](https://www.youtube.com/watch?v=xQAQXb3U9RA), and of course the hover glitch. I guess you could also use the Light Jak infinite flight glitch...
 
 ### Orb Guide
-- 🟡 JET-board hover glitch hints - certain orbs have a yellow/gold tint, and indicate that you should (and probably must) use the [hover glitch](https://www.youtube.com/watch?v=gEZQjj_pVuY&t=364s) or the Light Jak infinite flight glitch to reach them
+- 🟡 Hover/Flight glitch hints - certain orbs have a yellow/gold tint, and indicate that you're intended to (and probably must) use the [hover glitch](https://www.youtube.com/watch?v=gEZQjj_pVuY&t=364s) or the Light Jak infinite flight glitch to reach them
 - 🟠 Normal Orbs - any normal-looking orbs should NOT require the hover glitch / Light Jak infinite flight glitch
-- 🟣 Abahbounce hints - certain orbs have a blue/purple tint, and indicate that you should do an [Abahbounce](https://www.youtube.com/watch?v=G8fdBxKxocI) at that spot (probably to reach another Orb at a higher location)
+- 🟣 Abahbounce hints - certain orbs have a blue/purple tint, and indicate that you should do an [Abahbounce](https://www.youtube.com/watch?v=G8fdBxKxocI) from that spot (probably to reach another Orb at a higher location)
+- 🟢 Proxy hints - certain orbs have a green tint, and indicate that you should do a [Proxy](https://www.youtube.com/watch?v=TODO) from that spot (probably to reach another Orb at a higher location). Whether that's an on-foot proxy, JET-Board proxy, leaper proxy, or something else - you'll have to figure out.
 
 ### Minimap & Orb Tagging
 - There's a minimap added to the L3 HUD for most levels
@@ -41,10 +44,15 @@ There are now X orbs in total spread across every level in the game - and I mean
 - You can still collect orbs from side missions like the original game, and they DO count towards the per-level HUD counters
 - When you activate a side mission, you will notice that the "open orbs" despawn - this is intentional to avoid any issues with level load slots
   - Once the side mission is no longer active, the open orbs should respawn.
-<!-- - Note that the Stadium levels DO have open orbs, but they won't be spawned/cannot be collected while the race side missions are active. You'll have to find a way to load these levels without the race side missions being activated in order to get the open orbs 😉 -->
 
 ## Difficulty Toggles
 Some collectables are well-hidden and/or annoying to reach - you may want to ease your pain by using some of the below options to change the difficulty (you can find them under Game Options > Orb Hunt Options)
+
+There are some presets for these settings as well:
+- EASY - if you just want to explore all the nooks and weird parts of levels, without the difficult movement/speedrun tech, this might be for you
+- NORMAL - intended experience, still challenging but with some helpful features enabled
+- HARD - hardcore, no extra features to help you out
+
 - AUTOSAVE ON ORB - when enabled, autosave will kick in every time you collect an orb
 - ORB GLOW - ported from Jak 1, accessibility feature that adds a glow effect around orbs
 - ORB GHOSTS - when enabled, transparent "orb ghosts" will remain after collecting an orb (to help remind you of paths/what you've collected)
@@ -62,7 +70,7 @@ Some collectables are well-hidden and/or annoying to reach - you may want to eas
   - (NORMAL - normal physics)
   - LESS SLIP - Jak gets standpoints on most surfaces that he would normally slip off (just not steep surfaces/walls)
   - SPIDERMAN - Jak gets standpoints on any surface/wall
-- HOVER RESTRICTION - when enabled, the game enforces a hoverless mode for most Orbs
+- HOVER/FLIGHT GLITCH RESTRICTION - when enabled, the game provides a hoverless mode honor system for most Orbs
   - Only the yellow/gold "hover Orbs" can be picked up via hovering / Light Jak infinite flight glitch
   - After any hovering or Light Jak infinite flight, adds a 30s cooldown window during which you cannot collect *non-hover* Orbs
     - Collecting a *hover* Orb will instantly clear the cooldown

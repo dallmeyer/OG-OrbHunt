@@ -34,8 +34,22 @@
 
 (defun board-trick->text-id ((trick board-tricks))
   "return the in-game text ID for this trick"
-  ;; the text ID for the board tricks is in the same order as the enum!
-  (the text-id (+ (text-id trick-board-none) trick)))
+  (case trick
+    (((board-tricks board-boost-quick))
+      (text-id board-boost-quick)
+      )
+    (((board-tricks board-boost-quick-double))
+      (text-id board-boost-quick-double)
+      )
+    (((board-tricks board-boost-quick-triple))
+      (text-id board-boost-quick-triple)
+      )
+    (else
+      ;; the text ID for the board tricks is in the same order as the enum!
+      (the text-id (+ (text-id trick-board-none) trick))
+      )
+    )
+  )
 
 (defmethod render-combo board-trick-tracker ((this board-trick-tracker))
   (when (not (pc-cheats? (-> *pc-settings* cheats) board-tricks))
@@ -43,10 +57,10 @@
 
   (clear *temp-string*)
   ;; Also only print each trick type once
-  (let ((freq (new 'stack-no-clear 'array 'uint32 19))
-        (printed (new 'stack-no-clear 'array 'symbol 19)))
+  (let ((freq (new 'stack-no-clear 'array 'uint32 32))
+        (printed (new 'stack-no-clear 'array 'symbol 32)))
     ;; Initialize the arrays
-    (countdown (i 19)
+    (countdown (i 32)
       (set! (-> freq i) 0)
       (set! (-> printed i) #f))
 
@@ -61,6 +75,8 @@
         (unless (-> printed trick)
           (let ((times (-> freq trick))
                 (color (case trick
+                          (((board-tricks board-boost-quick) (board-tricks board-boost-quick-double) (board-tricks board-boost-quick-triple))
+                          "~14L") ;; gold (quickflip)
                           (((board-tricks board-boost) (board-tricks board-jump) (board-tricks board-duck-jump) (board-tricks board-quick-jump))
                           "~9L") ;; pink (X tricks)
                           (((board-tricks board-rail) (board-tricks board-rail-jump))

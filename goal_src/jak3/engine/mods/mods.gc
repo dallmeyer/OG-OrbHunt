@@ -2899,9 +2899,9 @@
         (send-event *camera* 'clear-slave-option (cam-slave-options LINE_OF_SIGHT))
         )         
       
-      ;; show bug report level info
-      (true! *display-bug-report*)
       (when (cpad-hold? 0 start)
+        ;; show bug report level info
+        (true! *display-bug-report*)
         ;; mark game won and give cheats
         (task-close! "city-win-introduction")
         (logior! (-> *pc-settings* cheats) (pc-cheats city-peace desert-peace))

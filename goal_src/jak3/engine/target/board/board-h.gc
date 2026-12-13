@@ -38,6 +38,9 @@
   (lightjak-swoop 26)
   (lightjak-freeze 27)
   (lightjak-shield 28)
+  (board-boost-quick 29)
+  (board-boost-quick-double 30)
+  (board-boost-quick-triple 31)
   )
 ;; ---board-tricks
 
@@ -240,6 +243,8 @@
    (charge-time             time-frame)
    (charge-progress         float)
    (zap-start-time          time-frame            :offset 3520)
+   (falling-time            time-frame)
+   (quickflip-combo?        symbol)
    )
   (:methods
     (add-to-trick-list (_type_ board-tricks float) none)

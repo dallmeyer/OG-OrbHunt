@@ -401,7 +401,45 @@
       (let ((f30-0 (fabs (-> self board roty-cum)))
             (f28-0 (vector-y-angle (-> self control transv)))
             (f0-2 (y-angle (-> self control)))
+            (bt (board-tricks board-boost))
+            (qf-mult 1)
             )
+        ;; quickflip test
+        (when (and (not (logtest? (-> self control old-status) (collide-status on-surface)))
+                   (nonzero? (-> self board l2-start-time))
+                   (nonzero? (-> self board falling-time))
+                   (<= (- (current-time) (-> self board spin-start-time)) 125) ;; most quickflips on flat are 90 or less, but with uneven terrain give some wiggle room
+                   (<= (- (-> self board l2-start-time) (-> self board spin-start-time)) 10) ;; usually 0 or less
+                   (>= (- (-> self board l2-start-time) (-> self board spin-start-time)) -25) ;; usually -10 or more
+                   (<= (- (current-time) (-> self board falling-time)) 105) ;; usually 90 or less
+                   )
+          (set! bt (board-tricks board-boost-quick))
+          (set! qf-mult 2)
+          ;; check for double/triple quickflip
+          (cond
+            ((not (-> self board quickflip-combo?)) ;; too slow doesn't count as a chain
+              )
+            ((or (= (-> self board trick-list 0) (board-tricks board-boost-quick))
+                 (and (= (-> self board trick-list 0) (board-tricks board-spin)) 
+                      (= (-> self board trick-list 1) (board-tricks board-boost-quick))))
+              (set! bt (board-tricks board-boost-quick-double))
+              (set! qf-mult 4)
+              )
+            ((or (= (-> self board trick-list 0) (board-tricks board-boost-quick-double))
+                 (and (= (-> self board trick-list 0) (board-tricks board-spin)) 
+                      (= (-> self board trick-list 1) (board-tricks board-boost-quick-double))))
+              (set! bt (board-tricks board-boost-quick-triple))
+              (set! qf-mult 8)
+              )
+            ((or (= (-> self board trick-list 0) (board-tricks board-boost-quick-triple))
+                 (and (= (-> self board trick-list 0) (board-tricks board-spin)) 
+                      (= (-> self board trick-list 1) (board-tricks board-boost-quick-triple))))
+              (set! bt (board-tricks board-boost-quick-triple))
+              (set! qf-mult 8)
+              )
+            )
+          (true! (-> self board quickflip-combo?))
+          )
         (if (not (time-elapsed? (-> self board halfpipe-time) (seconds 0.1)))
             (set! f28-0 (+ 32768.0 f28-0))
             )
@@ -409,13 +447,13 @@
           (when (and (>= f30-0 41870.223) (>= 32768.0 f0-5))
             (cond
               ((>= f30-0 191146.67)
-               (add-to-trick-list (-> self board) (board-tricks board-boost) 2000.0)
+               (add-to-trick-list (-> self board) bt (* 2000.0 qf-mult))
                )
               ((>= f30-0 126520.89)
-               (add-to-trick-list (-> self board) (board-tricks board-boost) 1000.0)
+               (add-to-trick-list (-> self board) bt (* 1000.0 qf-mult))
                )
               (else
-                (add-to-trick-list (-> self board) (board-tricks board-boost) 500.0)
+                (add-to-trick-list (-> self board) bt (* 500.0 qf-mult))
                 )
               )
             (let ((f30-1 (lerp-scale 20480.0 40960.0 f30-0 49152.0 182044.44)))
@@ -929,6 +967,9 @@
     (target-board-handler proc argc message block)
     )
   :enter (behavior ((arg0 meters) (arg1 meters) (arg2 symbol))
+    ;; orbhunt - see if we were on the ground long enough to invalidate quickflip combo
+    (when (> (- (current-time) (-> self board jump-land-time)) 70)
+      (false! (-> self board quickflip-combo?)))
     (if (= arg2 'hit)
         (set! arg2 #f)
         )
@@ -1406,6 +1447,7 @@
 (defstate target-board-falling (target)
   :event target-board-handler
   :enter (behavior ()
+    (set-time! (-> self board falling-time))
     (if (and (= *cheat-mode* 'debug) (cpad-hold? (-> self control cpad number) r2) (not *pause-lock*))
         (set! (-> self control mod-surface) *board-air-mods*)
         (set! (-> self control mod-surface) *board-jump-mods*)
