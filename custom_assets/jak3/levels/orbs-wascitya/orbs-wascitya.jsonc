@@ -154,13 +154,34 @@
       }
     },
     {
-      "trans": [ 2125.8818, 30.2690, -216.5956], // proxy hint on cactus (flut) near path to wascityb 
+      "trans": [ 2125.8818, 30.2690, -216.5956], // proxy hint on cactus (flut) near path to wascityb
       "etype": "skill",
       "game_task": 0,
       "quat": [ 0, 0, 0, 1],
       "bsphere": [ 2125.8818, 30.2690, -216.5956, 10],
       "lump": {
         "name":"wascitya-skill-10",
+        "proxy-hint": ["float", 1.0]
+      }
+    },
+    {
+      "trans": [ 2458.1257, 26.5361, 7.3590], // in corner behind wall/steps, SE 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 2458.1257, 26.5361, 7.3590, 10],
+      "lump": {
+        "name":"wascitya-skill-11"
+      }
+    },
+    {
+      "trans": [ 2353.0498, 18.4750, -0.3583], // proxy hint for leaper wall climb from old any% 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 2353.0498, 18.4750, -0.3583, 10],
+      "lump": {
+        "name":"wascitya-skill-12",
         "proxy-hint": ["float", 1.0]
       }
     }

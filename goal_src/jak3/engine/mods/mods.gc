@@ -1961,6 +1961,7 @@
 ;;   ))
 
 (define *got-trolled* #f)
+(define *dax-need-orbs* #f)
 (define *tmp-vec* (static-vector-meters -3.5 -3.0 1.0))
 (define *zoom-sensitivity-scale* 1.0)
 (define *show-mini-bigmap* #f)

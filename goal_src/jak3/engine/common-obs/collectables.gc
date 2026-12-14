@@ -2404,6 +2404,7 @@
 (define-extern get-vag-thing (function string string))
 (define-extern all-orbs-check? (function uint symbol))
 (define-extern need-orbs-string (function uint string))
+(define-extern *dax-need-orbs* symbol)
 (define-extern *level-cell-tasks* (array game-task))
 (defstate pending (fuel-cell)
   :virtual #t
@@ -2520,6 +2521,10 @@
                     #f
                     44
                     (bucket-id hud-draw-hud-alpha)
+                    )
+                  (when (not *dax-need-orbs*)
+                    (true! *dax-need-orbs*)
+                    (play-sound-file "need_orbs.mp3" (the int (* (-> *setting-control* user-current sfx-volume) 120.0)))
                     )
                   )
                 )
