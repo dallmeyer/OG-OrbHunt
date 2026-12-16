@@ -148,6 +148,251 @@
         "name":"nsta-skill-09"
       }
     },
+    {
+      "trans": [ 1904.4576, -30.4783, 1932.4165], // under misaligned flat rock on left wall entering cave, just past level line 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1904.4576, -30.4783, 1932.4165, 10],
+      "lump": {
+        "name":"nsta-skill-10"
+      }
+    },
+    {
+      "trans": [ 2014.5555, -22.8527, 1883.6723], // behind rock pillars on right side entering cave, just before level line 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 2014.5555, -22.8527, 1883.6723, 10],
+      "lump": {
+        "name":"nsta-skill-11"
+      }
+    },
+    {
+      "trans": [ 1882.4415, -19.2942, 1873.3615], // up/behind rock column at right corner in early entrance hallway
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1882.4415, -19.2942, 1873.3615, 10],
+      "lump": {
+        "name":"nsta-skill-12"
+      }
+    },
+    {
+      "trans": [ 1869.0291, -30.0754, 1932.3593], // behind rock columns on left wall entering cave, a bit past level line
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1869.0291, -30.0754, 1932.3593, 10],
+      "lump": {
+        "name":"nsta-skill-13"
+      }
+    },
+    {
+      "trans": [ 1785.7421, -30.7718, 1836.1711], // behind rocks and columns on left wall by lights before first vanilla orb area
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1785.7421, -30.7718, 1836.1711, 10],
+      "lump": {
+        "name":"nsta-skill-14"
+      }
+    },
+    {
+      "trans": [ 1833.8537, -21.1012, 1597.6640], // "upstairs" near ceiling on rock column in first vanilla orb area
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1833.8537, -21.1012, 1597.6640, 10],
+      "lump": {
+        "name":"nsta-skill-15"
+      }
+    },
+    {
+      "trans": [ 1828.3999, -32.7095, 1620.9360], // behind rock pillars up high in first vanilla orb area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1828.3999, -32.7095, 1620.9360, 10],
+      "lump": {
+        "name":"nsta-skill-16"
+      }
+    },
+    {
+      "trans": [ 1810.4886, -43.5031, 1601.0170], // between trio of rock pile/columns at end of first vanilla orb area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1810.4886, -43.5031, 1601.0170, 10],
+      "lump": {
+        "name":"nsta-skill-17"
+      }
+    },
+    {
+      "trans": [ 1832.6413, -55.8839, 1501.6712], // between rocks/columns in first vanilla orb area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1832.6413, -55.8839, 1501.6712, 10],
+      "lump": {
+        "name":"nsta-skill-18"
+      }
+    },
+    {
+      "trans": [ 1835.5500, -62.4271, 1477.2502], // in gap to void on right side between 2nd and 3rd vanilla orb areas 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1835.5500, -62.4271, 1477.2502, 10],
+      "lump": {
+        "name":"nsta-skill-19"
+      }
+    },
+    {
+      "trans": [ 1765.8159, -44.6798, 1455.4234], // up near ceiling behind stalacs at last vanilla orb area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1765.8159, -44.6798, 1455.4234, 10],
+      "lump": {
+        "name":"nsta-skill-20"
+      }
+    },
+    {
+      "trans": [ 1756.5068, -66.7520, 1457.6500], // in between rocks/columns in last vanilla orb area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1756.5068, -66.7520, 1457.6500, 10],
+      "lump": {
+        "name":"nsta-skill-21",
+        "bob-scale": ["float", 0.2187]
+      }
+    },
+    {
+      "trans": [ 1749.2318, -80.0962, 1357.3173], // behind rock columns on left after last vanilla orb area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1749.2318, -80.0962, 1357.3173, 10],
+      "lump": {
+        "name":"nsta-skill-22"
+      }
+    },
+    {
+      "trans": [ 1735.6298, -87.3272, 1315.7463], // behind rock columns on left after last vanilla orb area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1735.6298, -87.3272, 1315.7463, 10],
+      "lump": {
+        "name":"nsta-skill-23"
+      }
+    },
+    {
+      "trans": [ 1686.4716, -100.3580, 1043.7130], // up between rock columns under bridge/ramp in first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1686.4716, -100.3580, 1043.7130, 10],
+      "lump": {
+        "name":"nsta-skill-24"
+      }
+    },
+    {
+      "trans": [ 1563.8287, -114.3278, 974.2762], // between rock columns and raised lip of path in first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1563.8287, -114.3278, 974.2762, 10],
+      "lump": {
+        "name":"nsta-skill-25"
+      }
+    },
+    {
+      "trans": [ 1556.6320, -100.8094, 1101.8687], // behind rock columns along south wall in first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1556.6320, -100.8094, 1101.8687, 10],
+      "lump": {
+        "name":"nsta-skill-26"
+      }
+    },
+    {
+      "trans": [ 1565.0153, -117.1356, 874.0184], // bottom of dark tubing near exit from first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1565.0153, -117.1356, 874.0184, 10],
+      "lump": {
+        "name":"nsta-skill-27",
+        "bob-scale": ["float", 0.5937]
+      }
+    },
+    {
+      "trans": [ 1669.0665, -97.5249, 864.6843], // behind rock columns along north wall of first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1669.0665, -97.5249, 864.6843, 10],
+      "lump": {
+        "name":"nsta-skill-28"
+      }
+    },
+    {
+      "trans": [ 1756.2745, -89.8537, 1039.2022], // behind rock columns on wall next to ramp entrance hallway into first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1756.2745, -89.8537, 1039.2022, 10],
+      "lump": {
+        "name":"nsta-skill-29"
+      }
+    },
+    {
+      "trans": [ 1711.1170, -94.6707, 1075.3067], // behind stalacs along side of ramp from entrance hallway into first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1711.1170, -94.6707, 1075.3067, 10],
+      "lump": {
+        "name":"nsta-skill-30",
+        "bob-scale": ["float", 0.4687]
+      }
+    },
+    {
+      "trans": [ 1567.1883, -61.0068, 884.8991], // up on light near exit from first room to hallway to second room, dune hop eject 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1567.1883, -61.0068, 884.8991, 10],
+      "lump": {
+        "name":"nsta-skill-313"
+      }
+    },
+    {
+      "trans": [ 1569.9382, -51.3310, 899.5371], // up on dark tubing near exit from first room to hallway to second room, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1569.9382, -51.3310, 899.5371, 10],
+      "lump": {
+        "name":"nsta-skill-32",
+        "pickup-amount": ["float", 2.0], // abah hint
+        "bob-scale": ["float", 0.2812]
+      }
+    },
+    {
+      "trans": [ 1573.6960, -34.9806, 899.6978], // up on dark tubing structure near exit from first room, abah from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1573.6960, -34.9806, 899.6978, 10],
+      "lump": {
+        "name":"nsta-skill-33"
+      }
+    },
 
     {
       "trans": [ 1575.5922, -57.8030, 1006.1854], // between pair of orange/yellow egg things in middle of room

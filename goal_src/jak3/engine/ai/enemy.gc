@@ -2629,7 +2629,7 @@
          (let ((f30-4 0.0))
            (cond
              ((logtest? (penetrate jak-red-shockwave) (-> this incoming penetrate-using))
-              (format 0 "Intensity ~f (handle ~d)~%" f30-4 (process->handle this))
+              ;; (format 0 "Intensity ~f (handle ~d)~%" f30-4 (process->handle this))
               )
              (else
                (let ((f1-2 (vector-vector-xz-distance-squared (target-pos 0) (-> this root trans))))

@@ -3080,7 +3080,7 @@
     (if (not (logtest? (actor-option dont-override-fact) (-> sv-56 options)))
         (set! (-> sv-56 pickup-spawn-amount) 1.0)
         )
-    (format 0 "birth pickup at point ~S ~D~%" (enum->string pickup-type arg1) sv-48)
+    ;; (format 0 "birth pickup at point ~S ~D~%" (enum->string pickup-type arg1) sv-48)
     (while (> sv-48 0)
       (set! sv-48 (+ sv-48 -1))
       (when arg3

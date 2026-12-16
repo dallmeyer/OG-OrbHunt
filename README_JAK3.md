@@ -81,22 +81,25 @@ There are some presets for these settings as well:
 <details>
 <summary>Spoilers Ahead!</summary>
   <br/>
-  <details><summary>Secret Levels?</summary>Gardens North, Gardens South, Halfpipe, and Palace Rooftop are all levels left on the Jak 3 retail disc that you can't normally visit - all made accessible in this mod! I may or may not have reused Orb Hunt 2 orb locations for these... Oh yeah, Yakows are back, and might hold a few secrets!</details>
+  <details><summary>Secret Levels</summary>Gardens North, Gardens South, Halfpipe, and Palace Rooftop are all levels left on the Jak 3 retail disc that you can't normally visit - all made accessible in this mod! I may or may not have reused Orb Hunt 2 orb locations for these... Oh yeah, Yakows are back, and might hold a few secrets!</details>
 
   <br/>
   <details><summary>Orb Hunt 1 Reference</summary>There's a little audio easter egg if you find the orb that's similar to <a href="https://youtu.be/u88IsmH5KyQ?t=9604">Josh's last one in Spider Cave</a> during his Orb Hunt 1 playthrough!</details>
 
   <br/>
-  <details><summary>Trolled?</summary>We do a lil trolling in BTR... you'll know when you see/hear it.</details>
+  <details><summary>Trolled</summary>We do a lil trolling in BTR... you'll know when you see/hear it.</details>
 
   <br/>
-  <details><summary>Snow?</summary>Did you know there are some (incorrectly set) snow surfaces in Jak 3? They will give a snowy "poof" effect when you land on them, and I added a lil extra something too. (hint: Monk Temple)</details>
+  <details><summary>Extra Daxter Voicelines</summary>You might stumble across some added Daxter voicelines throughout.</details>
 
   <br/>
-  <details><summary>Orb Rewards?</summary>Power Cells! Some levels feature NPCs who will reward you with a Power Cell after collecting all the orbs in their level! These can be tracked from the Orb Counts page in the pause menu.</details>
+  <details><summary>Snow</summary>Did you know there are some (incorrectly set) snow surfaces in Jak 3? They will give a snowy "poof" effect when you land on them, and I added a lil extra something too. (hint: Monk Temple)</details>
+
+  <br/>
+  <details><summary>Orb Rewards</summary>Power Cells! Some levels feature NPCs who will reward you with a Power Cell after collecting all the orbs in their level! These can be tracked from the Orb Counts page in the pause menu.</details>
   
   <br/>
-  <details><summary>OOB Collectables?</summary>Secret Tapes! I got tired of only hiding things in-bounds, so I took some inspiration from THPS and hid Secret Tapes in out of bounds places in almost every level. These can be tracked from the Orb Counts page in the pause menu.</details>
+  <details><summary>OOB Collectables</summary>Secret Tapes! I got tired of only hiding things in-bounds, so I took some inspiration from THPS and hid Secret Tapes in out of bounds places in almost every level. These can be tracked from the Orb Counts page in the pause menu.</details>
 
   <br/>
   Maybe some others I'm forgetting...
