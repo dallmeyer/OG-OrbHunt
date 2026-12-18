@@ -39,7 +39,7 @@ expected = {
     'orbs-towerb': {'barg': 20},
     'orbs-ltowera': {'barg': 9},
     'orbs-ltowerb': {'barg': 4},
-    'orbs-nsta': {'barg': 11},
+    'orbs-nsta': {'barg': 57},
     'orbs-nstb': {'barg': 2},
     'orbs-templeb': {'barg': 16},
     'orbs-templea': {'barg': 8},

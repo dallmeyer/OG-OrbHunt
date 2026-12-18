@@ -393,6 +393,228 @@
         "name":"nsta-skill-33"
       }
     },
+    {
+      "trans": [ 1817.6572, -83.5962, 1177.3073], // behind rock columns on right side of entrance hallway past vanilla orb areas 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1817.6572, -83.5962, 1177.3073, 10],
+      "lump": {
+        "name":"nsta-skill-34"
+      }
+    },
+    {
+      "trans": [ 1784.4176, -81.3216, 1201.0699], // under lights on left in entrance hallway past vanilla orb areas 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1784.4176, -81.3216, 1201.0699, 10],
+      "lump": {
+        "name":"nsta-skill-35",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ 1786.8026, -63.1635, 1204.1767], // light on left in entrance hallway past vanilla orb areas, abah from ^  
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1786.8026, -63.1635, 1204.1767, 10],
+      "lump": {
+        "name":"nsta-skill-36",
+        "bob-scale": ["float", 0.5625]
+      }
+    },
+    {
+      "trans": [ 1795.7683, -53.3838, 1203.9189], // light on left in entrance hallway past vanilla orb areas, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1795.7683, -53.3838, 1203.9189, 10],
+      "lump": {
+        "name":"nsta-skill-37"
+      }
+    },
+    {
+      "trans": [ 1803.6812, -62.4201, 1101.6894], // up near ceiling behind rock pillar on right wall of hallway just before first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1803.6812, -62.4201, 1101.6894, 10],
+      "lump": {
+        "name":"nsta-skill-38"
+      }
+    },
+    {
+      "trans": [ 1761.8729, -100.0122, 973.6810], // behind rock column along east wall of first room
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1761.8729, -100.0122, 973.6810, 10],
+      "lump": {
+        "name":"nsta-skill-39"
+      }
+    },
+    {
+      "trans": [ 1624.7863, -102.8895, 1109.6278], // behind quad rock columns along south wall of first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1624.7863, -102.8895, 1109.6278, 10],
+      "lump": {
+        "name":"nsta-skill-40"
+      }
+    },
+    {
+      "trans": [ 1464.6489, -90.0678, 900.2197], // behind rock pillar on left wall in first room just before hallway to big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1464.6489, -90.0678, 900.2197, 10],
+      "lump": {
+        "name":"nsta-skill-41"
+      }
+    },
+    {
+      "trans": [ 1524.2069, -85.7339, 815.1897], // behind rock pillar on left wall start of hallway between rooms 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1524.2069, -85.7339, 815.1897, 10],
+      "lump": {
+        "name":"nsta-skill-42"
+      }
+    },
+    {
+      "trans": [ 1606.7883, -88.3914, 622.1287], // first orb behind west invis wall 2nd half of hallway between rooms 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1606.7883, -88.3914, 622.1287, 10],
+      "lump": {
+        "name":"nsta-skill-43"
+      }
+    },
+    {
+      "trans": [ 1620.6151, -89.0910, 631.0647], // behind west invis wall 2nd half of hallway between rooms 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1620.6151, -89.0910, 631.0647, 10],
+      "lump": {
+        "name":"nsta-skill-44"
+      }
+    },
+    {
+      "trans": [ 1644.0661, -90.6956, 658.8950], // behind west invis wall 2nd half of hallway between rooms 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1644.0661, -90.6956, 658.8950, 10],
+      "lump": {
+        "name":"nsta-skill-45"
+      }
+    },
+    {
+      "trans": [ 1674.7237, -83.6740, 683.6070], // orb behind rock pillar, behind west invis wall 2nd half of hallway between rooms 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1674.7237, -83.6740, 683.6070, 10],
+      "lump": {
+        "name":"nsta-skill-46"
+      }
+    },
+    {
+      "trans": [ 1682.8298, -83.5335, 702.4418], // last orb behind west invis wall 2nd half of hallway between rooms 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1682.8298, -83.5335, 702.4418, 10],
+      "lump": {
+        "name":"nsta-skill-47"
+      }
+    },
+    {
+      "trans": [ 1645.2832, -81.2878, 585.1153], // behind rock pile/column mid/east along south wall of big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1645.2832, -81.2878, 585.1153, 10],
+      "lump": {
+        "name":"nsta-skill-48"
+      }
+    },
+    {
+      "trans": [ 1538.0585, -94.3130, 646.1207], // behind rock pillars middle along south wall of big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1538.0585, -94.3130, 646.1207, 10],
+      "lump": {
+        "name":"nsta-skill-49"
+      }
+    },
+    {
+      "trans": [ 1568.7304, -72.6665, 600.2562], // concussor/spin/slide up dark tubing middle along south wall of big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1568.7304, -72.6665, 600.2562, 10],
+      "lump": {
+        "name":"nsta-skill-50"
+      }
+    },
+    {
+      "trans": [ 1758.2076, -83.3198, 1016.8745], // light climb along east wall in first room, concus boosted from bridge or something
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1758.2076, -83.3198, 1016.8745, 10],
+      "lump": {
+        "name":"nsta-skill-51"
+      }
+    },
+    {
+      "trans": [ 1746.9304, -66.4662, 1012.6430], // light climb along east wall in first room, concus double jump from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1746.9304, -66.4662, 1012.6430, 10],
+      "lump": {
+        "name":"nsta-skill-52"
+      }
+    },
+    {
+      "trans": [ 1741.2524, -60.3539, 1000.1217], // light climb along east wall in first room, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1741.2524, -60.3539, 1000.1217, 10],
+      "lump": {
+        "name":"nsta-skill-53"
+      }
+    },
+    {
+      "trans": [ 1742.5177, -63.4463, 988.2832], // light climb along east wall in first room, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1742.5177, -63.4463, 988.2832, 10],
+      "lump": {
+        "name":"nsta-skill-54"
+      }
+    },
+    {
+      "trans": [ 1751.2192, -63.2410, 977.7595], // tubes at end of light climb along east wall in first room, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1751.2192, -63.2410, 977.7595, 10],
+      "lump": {
+        "name":"nsta-skill-55"
+      }
+    },
 
     {
       "trans": [ 1575.5922, -57.8030, 1006.1854], // between pair of orange/yellow egg things in middle of room

@@ -38,7 +38,7 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 (define ORB_HUNT_DEBUG? #f) ;; when #t, hold L2 for extra debug prints
-(define startingDebugContinuePoint "ctyinda-start")
+(define startingDebugContinuePoint "nsta-start")
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;; Define Custom Settings Variables to use in mods
@@ -772,13 +772,13 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
   79 ;; "Haven Forest (South)"	;; 22
   39 ;; "Industrial Zone (North)"	;; 23
   63 ;; "Industrial Zone (South)"	;; 24
-  32 ;; "Main Town Ruins"	;; 25
-  3 ;; "Metal Head City (North)"	;; 26
-  15 ;; "Metal Head City (South)"	;; 27
+  39 ;; "Main Town Ruins"	;; 25
+  5 ;; "Metal Head City (North)"	;; 26
+  19 ;; "Metal Head City (South)"	;; 27
   20 ;; "Metal Head Tower"	;; 28
   9 ;; "Metal Head Tower (Entrance)"	;; 29
   4 ;; "Metal Head Tower (Top)"	;; 30
-  19 ;; "Metalhead Nest (North)"	;; 31
+  65 ;; "Metalhead Nest (North)"	;; 31
   2 ;; "Metalhead Nest (South)"	;; 32
   29 ;; "Monk Temple (Center)"	;; 33
   8 ;; "Monk Temple (Entrance)"	;; 34
@@ -790,7 +790,7 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
   47 ;; "New Haven (South)"	;; 40
   2 ;; "Onin's Tent"	;; 41
   12 ;; "Pac Man"	;; 42
-  65 ;; "Port"	;; 43
+  67 ;; "Port"	;; 43
   2 ;; "Power Station"	;; 44
   14 ;; "Sewers 1.1"	;; 45
   9 ;; "Sewers 1.2"	;; 46
@@ -807,8 +807,8 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
   8 ;; "Sewers 3.4"	;; 57
   7 ;; "Sewers 3.5"	;; 58
   23 ;; "Slums"	;; 59
-  69 ;; "Spargus (East)"	;; 60
-  90 ;; "Spargus (West)"	;; 61
+  71 ;; "Spargus (East)"	;; 60
+  104 ;; "Spargus (West)"	;; 61
   16 ;; "Spargus Arena"	;; 62
   9 ;; "Spargus Palace"	;; 63
   63 ;; "Stadium Ruins East"	;; 64
@@ -835,14 +835,14 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
   97 ;; "War Factory (Exterior)"	;; 85
   69 ;; "War Factory (Interior)"	;; 86
   1 ;; "Wasteland (Caves)"	;; 87
-  45 ;; "Wasteland (East)"	;; 88
+  48 ;; "Wasteland (East)"	;; 88
   67 ;; "Wasteland (Northeast)"	;; 89
   28 ;; "Wasteland (Northwest)"	;; 90
   8 ;; "Wasteland (South)"	;; 91
   41 ;; "Wasteland (Southeast but further south)"	;; 92
   107 ;; "Wasteland (Southeast)"	;; 93
   96 ;; "Wasteland (Southwest)"	;; 94
-  175 ;; "Wasteland (West)"	;; 95
+  179 ;; "Wasteland (West)"	;; 95
   26 ;; "Palace (Rooftop)"	;; 96
   ))
 
