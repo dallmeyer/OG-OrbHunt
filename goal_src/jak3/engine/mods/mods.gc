@@ -2035,11 +2035,12 @@
       ;; no music for at least 3s
       (cond 
         ((is-main-music-playing)
-          ;; already playing custom music -> make sure custom music isn't paused
+          ;; already playing custom music -> make sure custom music isn't paused, update volume maybe player was in options menu
+          (main-music-volume (the int (* 100.0 0.5 (-> *setting-control* user-current music-volume))))
           (resume-main-music))
         (else
           ;; not already playing custom music -> play custom music
-          (play-main-music "jak_ii_haven_proto.mp3" (the int (* 100 (-> *setting-control* user-current music-volume)))))
+          (play-main-music "jak_ii_haven_proto.mp3" (the int (* 100.0 0.5 (-> *setting-control* user-current music-volume)))))
         )
       )
     ((and (or (-> *setting-control* user-current music) (not *target*))
@@ -2049,7 +2050,7 @@
       (process-spawn-function process :name "music-killa"
         (lambda :behavior process ()
           (dotimes (i 100)
-            (main-music-volume (- 100 i))
+            (main-music-volume (the int (* (- 100.0 i) 0.5 (-> *setting-control* user-current music-volume))))
             (suspend)
             )
           (stop-main-music)
