@@ -319,6 +319,10 @@ u64 playMP3(u32 filePathu32, u32 volume) {
   return playMP3_internal(filePathu32, volume, false);
 }
 
+u64 isMainMusicPlaying() {
+  return bool_to_symbol(mainMusicSound);
+}
+
 // Function to stop the Main Music.
 void stopMainMusic() {
   mainMusicMutex.lock();
@@ -1681,6 +1685,7 @@ void init_common_pc_port_functions(
   make_func_symbol_func("pause-main-music", (void*)pauseMainMusic);
   make_func_symbol_func("stop-main-music", (void*)stopMainMusic);
   make_func_symbol_func("resume-main-music", (void*)resumeMainMusic);
+  make_func_symbol_func("is-main-music-playing", (void*)isMainMusicPlaying);
 
   make_func_symbol_func("main-music-volume", (void*)changeMainMusicVolume);
 

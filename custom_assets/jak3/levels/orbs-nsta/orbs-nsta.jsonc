@@ -368,7 +368,7 @@
       "quat": [ 0, 0, 0, 1],
       "bsphere": [ 1567.1883, -61.0068, 884.8991, 10],
       "lump": {
-        "name":"nsta-skill-313"
+        "name":"nsta-skill-31"
       }
     },
     {
@@ -613,6 +613,234 @@
       "bsphere": [ 1751.2192, -63.2410, 977.7595, 10],
       "lump": {
         "name":"nsta-skill-55"
+      }
+    },
+    {
+      "trans": [ 1506.1306, -94.6464, 1080.0550], // cubby behind rock pillar in SW of first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1506.1306, -94.6464, 1080.0550, 10],
+      "lump": {
+        "name":"nsta-skill-56"
+      }
+    },
+    {
+      "trans": [ 1458.9973, -58.1443, 1003.0064], // up in hole in ceiling along west wall of first room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1458.9973, -58.1443, 1003.0064, 10],
+      "lump": {
+        "name":"nsta-skill-57"
+      }
+    },
+    {
+      "trans": [ 1726.0505, -71.8413, 674.1655], // behind stalacs at elbow of hallway between rooms 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1726.0505, -71.8413, 674.1655, 10],
+      "lump": {
+        "name":"nsta-skill-58",
+        "bob-scale": ["float", 0.3437]
+      }
+    },
+    {
+      "trans": [ 1456.1501, -103.1025, 555.0324], // along lip of raised area center/SWish big room, proxy hint 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1456.1501, -103.1025, 555.0324, 10],
+      "lump": {
+        "name":"nsta-skill-59",
+        "proxy-hint": ["float", 1.0]
+      }
+    },
+    {
+      "trans": [ 1457.7252, -27.4416, 561.0138], // way up on dark tubes at ceiling, center/SWish big room, proxy from ^
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1457.7252, -27.4416, 561.0138, 10],
+      "lump": {
+        "name":"nsta-skill-60"
+      }
+    },
+    {
+      "trans": [ 1273.4521, -72.8929, 485.0220], // hidden in backside of rock wall that mud river goes behind, west side of big room
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1273.4521, -72.8929, 485.0220, 10],
+      "lump": {
+        "name":"nsta-skill-61"
+      }
+    },
+    {
+      "trans": [ 1288.1660, -77.9683, 456.9893], // between a bunch of collision-less rocks along inside of west wall (not mud river side) 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1288.1660, -77.9683, 456.9893, 10],
+      "lump": {
+        "name":"nsta-skill-62"
+      }
+    },
+    {
+      "trans": [ 1385.2196, -57.6913, 244.3116], // behind rocks along NW wall of big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1385.2196, -57.6913, 244.3116, 10],
+      "lump": {
+        "name":"nsta-skill-63"
+      }
+    },
+    {
+      "trans": [ 1332.7048, -48.1879, 274.6837], // mid level rocks along NW wall of big room
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1332.7048, -48.1879, 274.6837, 10],
+      "lump": {
+        "name":"nsta-skill-64",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ 1334.2391, -28.5183, 275.7677], // up in hole in ceiling along NW wall of big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1334.2391, -28.5183, 275.7677, 10],
+      "lump": {
+        "name":"nsta-skill-65"
+      }
+    },
+    {
+      "trans": [ 1319.3698, -90.9878, 436.1134], // behind small rock cluster near north opening to mud river in big room
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1319.3698, -90.9878, 436.1134, 10],
+      "lump": {
+        "name":"nsta-skill-66"
+      }
+    },
+    {
+      "trans": [ 1482.6333, -84.5446, 316.1577], // in between bunch of collision-less rocks north end of big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1482.6333, -84.5446, 316.1577, 10],
+      "lump": {
+        "name":"nsta-skill-67"
+      }
+    },
+    {
+      "trans": [ 1575.2429, -60.0789, 341.7643], // on top of slippery rocks, above lights, north eastish big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1575.2429, -60.0789, 341.7643, 10],
+      "lump": {
+        "name":"nsta-skill-68"
+      }
+    },
+    {
+      "trans": [ 1577.4047, -88.0301, 339.0232], // in crevice of interior rock wall with lights, north eastish big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1577.4047, -88.0301, 339.0232, 10],
+      "lump": {
+        "name":"nsta-skill-69"
+      }
+    },
+    {
+      "trans": [ 1584.8643, -85.1945, 339.7288], // in crevice of interior rock wall with lights, north eastish big room  
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1584.8643, -85.1945, 339.7288, 10],
+      "lump": {
+        "name":"nsta-skill-70"
+      }
+    },
+    {
+      "trans": [ 1645.3435, -63.3353, 439.4137], // on top of annoying forced-run sphere tops in middle/east big room (light IJs, circle>X to climb) 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1645.3435, -63.3353, 439.4137, 10],
+      "lump": {
+        "name":"nsta-skill-71"
+      }
+    },
+    {
+      "trans": [ 1676.0916, -95.9364, 559.0310], // along rock wall behind dark tubing in SE big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1676.0916, -95.9364, 559.0310, 10],
+      "lump": {
+        "name":"nsta-skill-72"
+      }
+    },
+    {
+      "trans": [ 1633.453125, -100.0471573, 500.3585510253906], // inside cocoon
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [1633.453125, -100.0471573, 500.3585510253906, 10],
+      "lump": {
+        "name":"nsta-skill-73",
+        "alt-actor": "nst-cocoon-a-22"
+      }
+    },
+    {
+      "trans": [ 1660.7349853515625, -85.3086319, 373.9527282714844], // inside cocoon
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [1660.7349853515625, -85.3086319, 373.9527282714844, 10],
+      "lump": {
+        "name":"nsta-skill-74",
+        "alt-actor": "nst-cocoon-a-20"
+      }
+    },
+    {
+      "trans": [ 1540.0511474609375, -98.99538422, 339.69427490234375], // inside cocoon
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [1540.0511474609375, -98.99538422, 339.69427490234375, 10],
+      "lump": {
+        "name":"nsta-skill-75",
+        "alt-actor": "nst-cocoon-a-21"
+      }
+    },
+    {
+      "trans": [ 1382.4825439453125, -85.66226959, 595.9932250976563], // inside cocoon
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [1382.4825439453125, -85.66226959, 595.9932250976563, 10],
+      "lump": {
+        "name":"nsta-skill-76",
+        "alt-actor": "nst-cocoon-a-18"
+      }
+    },
+    {
+      "trans": [ 1342.0906982421875, -100.0425262, 459.2325744628906], // inside cocoon
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [1342.0906982421875, -100.0425262, 459.2325744628906, 10],
+      "lump": {
+        "name":"nsta-skill-77",
+        "alt-actor": "nst-cocoon-a-19"
       }
     },
 

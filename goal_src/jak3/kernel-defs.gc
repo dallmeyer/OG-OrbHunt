@@ -280,6 +280,7 @@
 (define-extern stop-main-music (function none))
 (define-extern resume-main-music (function none))
 (define-extern main-music-volume (function int none))
+(define-extern is-main-music-playing (function symbol))
 ;;main music end
 (define-extern play-sound-file (function string int symbol))
 (define-extern stop-sound-file (function string none))

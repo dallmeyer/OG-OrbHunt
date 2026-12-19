@@ -1970,6 +1970,7 @@
 (define-extern start-credits-yolo (function none))
 (define-extern orb-placer-maintenance (function none))
 (define *hover-follow-cam?* #f)
+(define *no-music-time* (the-as time-frame #f))
 (defun mod-run-each-frame ()
   (when *debug-segment*
     (orb-placer-maintenance)
@@ -2012,6 +2013,47 @@
         (start 'play (get-current-continue-forced *game-info*))
         (send-event *camera* 'set-slave-option (cam-slave-options COLLIDE))
         (send-event *camera* 'set-slave-option (cam-slave-options LINE_OF_SIGHT))
+        )
+      )
+    )
+
+  ;; toggle fallback music on/off
+  (cond
+    ((-> *setting-control* user-current music)
+      (set! *no-music-time* (the-as time-frame #f)))
+    ((= *no-music-time* #f)
+      (set-g-time! *no-music-time*))
+    )
+  (cond
+    ((paused?)
+      ;; paused, make sure any custom music is paused
+      (if (is-main-music-playing)
+        (pause-main-music))
+      )
+    ((and (not (-> *setting-control* user-current music))
+          (or (not *no-music-time*) (g-time-elapsed? *no-music-time* (seconds 3))))
+      ;; no music for at least 3s
+      (cond 
+        ((is-main-music-playing)
+          ;; already playing custom music -> make sure custom music isn't paused
+          (resume-main-music))
+        (else
+          ;; not already playing custom music -> play custom music
+          (play-main-music "jak_ii_haven_proto.mp3" (the int (* 100 (-> *setting-control* user-current music-volume)))))
+        )
+      )
+    ((and (or (-> *setting-control* user-current music) (not *target*))
+          (is-main-music-playing)
+          (not (process-by-name "music-killa" *active-pool*)))
+      ;; vanilla music or jak gone, and playing custom music -> fade out then stop custom music
+      (process-spawn-function process :name "music-killa"
+        (lambda :behavior process ()
+          (dotimes (i 100)
+            (main-music-volume (- 100 i))
+            (suspend)
+            )
+          (stop-main-music)
+          )
         )
       )
     )
@@ -2482,6 +2524,17 @@
   (clear-entity-kill-mask "mhcity-puffer-large-7")
   (clear-entity-kill-mask "mhcity-puffer-large-10")
   (clear-entity-kill-mask "mhcity-puffer-large-9")
+
+  (clear-entity-kill-mask "nst-cocoon-a-22")
+  (clear-entity-kill-mask "nst-cocoon-a-20")
+  (clear-entity-kill-mask "nst-cocoon-a-21")
+  (clear-entity-kill-mask "nst-cocoon-a-18")
+  (clear-entity-kill-mask "nst-cocoon-a-19")
+  (clear-entity-kill-mask "nst-cocoon-a-15")
+  (clear-entity-kill-mask "nst-cocoon-a-17")
+  (clear-entity-kill-mask "nst-cocoon-a-16")
+  (clear-entity-kill-mask "nst-cocoon-a-13")
+  (clear-entity-kill-mask "nst-cocoon-a-14")
 
   ;; pick some level to check loaded for these doors to open - just used the level they're in since they're warp-gates anyway
   (let ((door (the cty-door (process-by-ename "factoryb-cty-door-1"))))
