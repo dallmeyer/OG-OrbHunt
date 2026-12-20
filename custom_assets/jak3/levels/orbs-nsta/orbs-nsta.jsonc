@@ -109,21 +109,21 @@
       }
     },
     {
-      "trans": [ 1222.1147, -23.9645, 225.0255], // up on slippery rock, follow from mud-fall wall ^^
+      "trans": [ 1293.2558, -54.6248, 362.7965], // up above lights along rock wall next to mud river path north 
       "etype": "skill",
       "game_task": 0,
-      "quat" : [0, 0, 0, 1],
-      "bsphere": [ 1222.1147, -23.9645, 225.0255, 10],
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1293.2558, -54.6248, 362.7965, 10],
       "lump": {
         "name":"nsta-skill-06"
       }
     },
     {
-      "trans": [ 1223.25, -44.38, 240.79 ], // up on rock near mud-fall, drop down from ^
+      "trans": [ 1625.7973, -71.0439, 564.0795], // up on dark tubing near ceiling, above entrance to big room 
       "etype": "skill",
       "game_task": 0,
-      "quat" : [0, 0, 0, 1],
-      "bsphere": [ 1223.25, -44.38, 240.79 , 10],
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1625.7973, -71.0439, 564.0795, 10],
       "lump": {
         "name":"nsta-skill-07"
       }
@@ -841,6 +841,230 @@
       "lump": {
         "name":"nsta-skill-77",
         "alt-actor": "nst-cocoon-a-19"
+      }
+    },
+    {
+      "trans": [  1820.3298, -38.7091, 1831.7929], // kill 100 egg spiders
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1820.3298, -38.7091, 1831.7929, 10],
+      "lump": {
+        "name":"nsta-skill-78",
+        "alt-actor": "spider-manager-1"
+      }
+    },
+    {
+      "trans": [ 1280.6809, -75.3348, 646.9210], // on rocks left side of bridge over mud river, dune hop eject from hallway side 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1280.6809, -75.3348, 646.9210, 10],
+      "lump": {
+        "name":"nsta-skill-79"
+      }
+    },
+    {
+      "trans": [ 1282.9581, -108.4944, 646.3699], // in mud river behind invis wall, left of bridge; keep going over from ^ and slip behind invis wall
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1282.9581, -108.4944, 646.3699, 10],
+      "lump": {
+        "name":"nsta-skill-80",
+        "bob-scale": ["float", 0.5937]
+      }
+    },
+    {
+      "trans": [ 1246.0717, -87.2822, 597.9640], // between rocks right hallway side of bridge, have to go behind invis wall on right side 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1246.0717, -87.2822, 597.9640, 10],
+      "lump": {
+        "name":"nsta-skill-81"
+      }
+    },
+    {
+      "trans": [ 1248.3121, -103.8467, 586.3917], // along rock wall on mud river, right of bridge, behind invis wall; drop down from above 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1248.3121, -103.8467, 586.3917, 10],
+      "lump": {
+        "name":"nsta-skill-82"
+      }
+    },
+    {
+      "trans": [ 1445.5726, -94.9562, 706.2952], // corner of rock wall in SW big room, next to toilet bowl 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1445.5726, -94.9562, 706.2952, 10],
+      "lump": {
+        "name":"nsta-skill-83"
+      }
+    },
+    {
+      "trans": [ 1485.9882, -93.6880, 685.3894], // between rock pillars along wall in south west-ish big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1485.9882, -93.6880, 685.3894, 10],
+      "lump": {
+        "name":"nsta-skill-84",
+        "bob-scale": ["float", -1.0] // no bob
+      }
+    },
+    {
+      "trans": [ 1497.6320, -66.8758, 657.8623], // on top of light on south wall big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1497.6320, -66.8758, 657.8623, 10],
+      "lump": {
+        "name":"nsta-skill-85"
+      }
+    },
+    {
+      "trans": [ 1699.8666, -88.6528, 364.5521], // crevice in back side of interior wall in NE big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1699.8666, -88.6528, 364.5521, 10],
+      "lump": {
+        "name":"nsta-skill-86"
+      }
+    },
+    {
+      "trans": [ 1667.3078, -68.6085, 341.9886], // on top of lights on interior wall NE big room
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1667.3078, -68.6085, 341.9886, 10],
+      "lump": {
+        "name":"nsta-skill-87"
+      }
+    },
+    {
+      "trans": [ 1666.0194, -67.2388, 353.5855], // on top of lights on interior wall NE big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1666.0194, -67.2388, 353.5855, 10],
+      "lump": {
+        "name":"nsta-skill-88"
+      }
+    },
+    {
+      "trans": [ 1675.0266, -62.5008, 360.8496], // on top of lights on interior wall NE big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1675.0266, -62.5008, 360.8496, 10],
+      "lump": {
+        "name":"nsta-skill-89"
+      }
+    },
+    {
+      "trans": [ 1767.1922, -74.8793, 341.8639], // crevice in outer rock wall NE big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1767.1922, -74.8793, 341.8639, 10],
+      "lump": {
+        "name":"nsta-skill-90"
+      }
+    },
+    {
+      "trans": [ 1756.2885, -62.4492, 471.8006], // behind phallac stalacs on east side wall big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1756.2885, -62.4492, 471.8006, 10],
+      "lump": {
+        "name":"nsta-skill-91"
+      }
+    },
+    {
+      "trans": [ 1652.9498, -69.4303, 481.2726], // on top of light kinda mid SEish big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1652.9498, -69.4303, 481.2726, 10],
+      "lump": {
+        "name":"nsta-skill-92"
+      }
+    },
+    {
+      "trans": [ 1607.1578, -55.1751, 357.5571], // on top of light north slight eastish big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1607.1578, -55.1751, 357.5571, 10],
+      "lump": {
+        "name":"nsta-skill-93"
+      }
+    },
+    {
+      "trans": [ 1277.7785, -74.5215, 286.9839], // small alcove in rock wall near bottom of mud river waterfall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1277.7785, -74.5215, 286.9839, 10],
+      "lump": {
+        "name":"nsta-skill-94"
+      }
+    },
+    {
+      "trans": [ 1579.7857, -75.0794, 593.9509], // up on dark tubing near ceiling, above entrance to big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1579.7857, -75.0794, 593.9509, 10],
+      "lump": {
+        "name":"nsta-skill-95"
+      }
+    },
+    {
+      "trans": [ 1698.0729, -94.5661, 452.1889], // base of rocks and dark tubing along east side of big room
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1698.0729, -94.5661, 452.1889, 10],
+      "lump": {
+        "name":"nsta-skill-96",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ 1697.7689, -68.9921, 450.6665], // up on light along east side of big room, abah concussor from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1697.7689, -68.9921, 450.6665, 10],
+      "lump": {
+        "name":"nsta-skill-97"
+      }
+    },
+    {
+      "trans": [ 1685.3684, -67.6161, 467.0590], // along dark tubing up high near lights along east side of big room, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1685.3684, -67.6161, 467.0590, 10],
+      "lump": {
+        "name":"nsta-skill-98"
+      }
+    },
+    {
+      "trans": [ 1604.9814, -58.5810, 424.7662], // up on dark tubing near ceiling center slight east, dune hop eject yolo
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1604.9814, -58.5810, 424.7662, 10],
+      "lump": {
+        "name":"nsta-skill-99"
       }
     },
 

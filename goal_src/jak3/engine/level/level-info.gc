@@ -17283,7 +17283,7 @@
                :callback-list '()
                :borrow (new 'static 'level-borrow-info
                 :alias #f
-                :borrow-size (new 'static 'array uint16 5 #x20 #x0 #x0 #x0 #x0)
+                :borrow-size (new 'static 'array uint16 5 #x100 #x0 #x0 #x0 #x0)
                 :borrow-info (new 'static 'array object 5 '(orbs-nsta display) #f #f #f #f)
                 )
                :bottom-height (meters -150)

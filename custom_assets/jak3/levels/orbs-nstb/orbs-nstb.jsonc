@@ -341,7 +341,455 @@
       "lump": {
         "name":"nstb-skill-28"
       }
+    },
+    {
+      "trans": [ 1222.1147, -23.9645, 225.0255], // up on slippery rock, follow from mud-fall wall (orb in nsta)
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ 1222.1147, -23.9645, 225.0255, 10],
+      "lump": {
+        "name":"nstb-skill-29"
+      }
+    },
+    {
+      "trans": [ 1223.25, -44.38, 240.79 ], // up on rock near mud-fall, drop down from ^
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ 1223.25, -44.38, 240.79 , 10],
+      "lump": {
+        "name":"nstb-skill-30"
+      }
+    },
+    {
+      "trans": [ 1223.4642, -65.5532, 260.8715], // on rock column behind invis wall left side of mud waterfall, drop down from above 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1223.4642, -65.5532, 260.8715, 10],
+      "lump": {
+        "name":"nstb-skill-31"
+      }
+    },
+    {
+      "trans": [ 1209.8084, -68.8183, 269.6511], // on rock column behind invis wall left side of mud waterfall, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1209.8084, -68.8183, 269.6511, 10],
+      "lump": {
+        "name":"nstb-skill-32"
+      }
+    },
+    {
+      "trans": [ 772.9524, -46.1070, 670.1417], // up high on light (follow from nearby light you concussor to), south east corner of west side 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 772.9524, -46.1070, 670.1417, 10],
+      "lump": {
+        "name":"nstb-skill-33",
+        "bob-scale": ["float", 0.8125]
+      }
+    },
+    {
+      "trans": [ 701.4844, -103.8386, 724.5334], // proxy hint along south westish below river 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 701.4844, -103.8386, 724.5334, 10],
+      "lump": {
+        "name":"nstb-skill-34",
+        "proxy-hint": ["float", 1.0],
+        "bob-scale": ["float", 0.9375]
+      }
+    },
+    {
+      "trans": [ 705.5302, -56.5672, 735.2327], // up high on rock wall south westish, proxy from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 705.5302, -56.5672, 735.2327, 10],
+      "lump": {
+        "name":"nstb-skill-35"
+      }
+    },
+    {
+      "trans": [ 772.9129, -88.0644, 754.5076], // in secret cubby along southern rock wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 772.9129, -88.0644, 754.5076, 10],
+      "lump": {
+        "name":"nstb-skill-36"
+      }
+    },
+    {
+      "trans": [ 1208.2379, -48.8640, 278.8865], // up on lights just west of mud waterfall, jetboard ramp eject up here 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1208.2379, -48.8640, 278.8865, 10],
+      "lump": {
+        "name":"nstb-skill-37"
+      }
+    },
+    {
+      "trans": [ 1184.1539, -45.2044, 295.4591], // up on lights west of mud waterfall, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1184.1539, -45.2044, 295.4591, 10],
+      "lump": {
+        "name":"nstb-skill-38"
+      }
+    },
+    {
+      "trans": [ 1217.6864, -36.3259, 281.1480], // up on lights west of mud waterfall, follow from ^^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1217.6864, -36.3259, 281.1480, 10],
+      "lump": {
+        "name":"nstb-skill-39"
+      }
+    },
+    {
+      "trans": [ 1135.9475, -79.2777, 468.1907], // in corner of rock wall at end of platform above toilet bowl, SE top area
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1135.9475, -79.2777, 468.1907, 10],
+      "lump": {
+        "name":"nstb-skill-40"
+      }
+    },
+    {
+      "trans": [ 1165.9644, -83.6383, 449.0655], // in corner of rock wall, SE corner of top area above toilet bowl 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1165.9644, -83.6383, 449.0655, 10],
+      "lump": {
+        "name":"nstb-skill-41"
+      }
+    },
+    {
+      "trans": [ 1086.4123, -57.1121, 317.6794], // up on mushroom rock above mud ramp, jetboard yolo up here 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1086.4123, -57.1121, 317.6794, 10],
+      "lump": {
+        "name":"nstb-skill-42"
+      }
+    },
+    {
+      "trans": [ 1128.0126, -110.4361, 465.8069], // in lower rock wall SE corner of top area, just before toilet bowl 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1128.0126, -110.4361, 465.8069, 10],
+      "lump": {
+        "name":"nstb-skill-43"
+      }
+    },
+    {
+      "trans": [ 1115.2703, -92.8327, 425.6095], // IJ underside of bridge over mud river, east top area
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ -0.9363, -0.0005, 0.3511, -0.0015],
+      "bsphere": [ 1115.2703, -92.8327, 425.6095, 10],
+      "lump": {
+        "name":"nstb-skill-44"
+      }
+    },
+    {
+      "trans": [ 1077.3972, -114.9836, 452.1437], // in mud river between bridge and toilet bowl, under ground lip (dive briefly) 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1077.3972, -114.9836, 452.1437, 10],
+      "lump": {
+        "name":"nstb-skill-45",
+        "bob-scale": ["float", 0.6250]
+      }
+    },
+    {
+      "trans": [ 1101.0838, -96.7693, 549.5003], // behind rock columns south east rock wall behind toilet bowl 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1101.0838, -96.7693, 549.5003, 10],
+      "lump": {
+        "name":"nstb-skill-46"
+      }
+    },
+    {
+      "trans": [ 1031.1517, -100.5710, 509.4865], // corner in south rock wall of top area, not far from toilet bowl
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1031.1517, -100.5710, 509.4865, 10],
+      "lump": {
+        "name":"nstb-skill-47",
+        "bob-scale": ["float", 0.4687]
+      }
+    },
+    {
+      "trans": [ 947.4106, -101.4582, 284.7613], // behind dark tubing along north rock wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 947.4106, -101.4582, 284.7613, 10],
+      "lump": {
+        "name":"nstb-skill-48"
+      }
+    },
+    {
+      "trans": [ 776.1607, -106.9972, 312.9812], // in water on north side of island, along north "shore" 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 776.1607, -106.9972, 312.9812, 10],
+      "lump": {
+        "name":"nstb-skill-49",
+        "bob-scale": ["float", 0.2812]
+      }
+    },
+    {
+      "trans": [ 705.7954, -86.2708, 393.6516], // IJ underside of broken bridge north end of west side 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ -0.2635, -0.0016, 0.9646, -0.0004],
+      "bsphere": [ 705.7954, -86.2708, 393.6516, 10],
+      "lump": {
+        "name":"nstb-skill-50"
+      }
+    },
+    {
+      "trans": [ 811.9619, -85.9429, 275.9582], // troll hole along north westish rock wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 811.9619, -85.9429, 275.9582, 10],
+      "lump": {
+        "name":"nstb-skill-51"
+      }
+    },
+    {
+      "trans": [ 604.8106, -61.6656, 464.4210], // behind invis wall along north end of west rock wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 604.8106, -61.6656, 464.4210, 10],
+      "lump": {
+        "name":"nstb-skill-52",
+        "bob-scale": ["float", 0.5312]
+      }
+    },
+    {
+      "trans": [ 627.4252, -95.0615, 343.3581], // tricky gap in NW corner rock wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 627.4252, -95.0615, 343.3581, 10],
+      "lump": {
+        "name":"nstb-skill-53"
+      }
+    },
+    {
+      "trans": [ 632.8149, -95.0806, 337.5622], // tricky gap in NW corner rock wall  
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 632.8149, -95.0806, 337.5622, 10],
+      "lump": {
+        "name":"nstb-skill-54"
+      }
+    },
+    {
+      "trans": [ 637.6330, -42.6966, 487.8985], // light climb along west side 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 637.6330, -42.6966, 487.8985, 10],
+      "lump": {
+        "name":"nstb-skill-55"
+      }
+    },
+    {
+      "trans": [ 646.5516, -28.6483, 480.7514], // light climb along west side, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 646.5516, -28.6483, 480.7514, 10],
+      "lump": {
+        "name":"nstb-skill-56"
+      }
+    },
+    {
+      "trans": [ 656.7445, -26.3681, 464.4618], // light climb along west side, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 656.7445, -26.3681, 464.4618, 10],
+      "lump": {
+        "name":"nstb-skill-57"
+      }
+    },
+    {
+      "trans": [ 647.6140, -26.3879, 444.6876], // light climb along west side, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 647.6140, -26.3879, 444.6876, 10],
+      "lump": {
+        "name":"nstb-skill-58"
+      }
+    },
+    {
+      "trans": [ 926.0991, -91.5974, 799.3512], // between rock columns along south wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 926.0991, -91.5974, 799.3512, 10],
+      "lump": {
+        "name":"nstb-skill-59"
+      }
+    },
+    {
+      "trans": [ 931.3157, -95.2810, 765.1563], // just behind lip of path towards south wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 931.3157, -95.2810, 765.1563, 10],
+      "lump": {
+        "name":"nstb-skill-60"
+      }
+    },
+    {
+      "trans": [ 944.5802, -76.9570, 803.9810], // behind phallic stalac along south wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 944.5802, -76.9570, 803.9810, 10],
+      "lump": {
+        "name":"nstb-skill-61"
+      }
+    },
+    {
+      "trans": [ 904.5721, -54.7589, 780.1802], // mid-level/on top of mushroom rocks along south wall, jetboard yolo 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 904.5721, -54.7589, 780.1802, 10],
+      "lump": {
+        "name":"nstb-skill-62"
+      }
+    },
+    {
+      "trans": [ 909.7799, -65.8846, 795.7338], // mid-level/on top of mushroom rocks along south wall, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 909.7799, -65.8846, 795.7338, 10],
+      "lump": {
+        "name":"nstb-skill-63"
+      }
+    },
+    {
+      "trans": [ 982.1235, -95.2000, 781.6070], // behind/under rock columns along south wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 982.1235, -95.2000, 781.6070, 10],
+      "lump": {
+        "name":"nstb-skill-64"
+      }
+    },
+    {
+      "trans": [ 1080.8734, -92.4835, 765.2254], // along rock wall behind dark tubing, immediate left as you enter from lower hallway 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1080.8734, -92.4835, 765.2254, 10],
+      "lump": {
+        "name":"nstb-skill-65"
+      }
+    },
+    {
+      "trans": [  913.0893, -84.7184, 686.9334], // in between columns interior rock columns cluster, south central 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [  913.0893, -84.7184, 686.9334, 10],
+      "lump": {
+        "name":"nstb-skill-66"
+      }
+    },
+    {
+      "trans": [ 936.2658, -65.3421, 675.8474], // light along south central interior wall/rock columns, uppercut concussor from lower light 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 936.2658, -65.3421, 675.8474, 10],
+      "lump": {
+        "name":"nstb-skill-67"
+      }
+    },
+    {
+      "trans": [ 920.8519, -58.8343, 699.7391], // dark tubing along south central interior wall/rock columns, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 920.8519, -58.8343, 699.7391, 10],
+      "lump": {
+        "name":"nstb-skill-68"
+      }
+    },
+    {
+      "trans": [ 978.3728, -77.2160, 574.5782], // hiding along rock wall north part of bottom area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 978.3728, -77.2160, 574.5782, 10],
+      "lump": {
+        "name":"nstb-skill-69"
+      }
+    },
+    {
+      "trans": [ 1058.5263, -67.5684, 725.8878], // on top of dark tubing near ceiling, dune hop eject 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1058.5263, -67.5684, 725.8878, 10],
+      "lump": {
+        "name":"nstb-skill-70"
+      }
+    },
+    {
+      "trans": [ 1012.4647, -59.4516, 584.2841], // mid level rock wall, north eastish part of bottom area 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1012.4647, -59.4516, 584.2841, 10],
+      "lump": {
+        "name":"nstb-skill-71"
+      }
+    },
+    {
+      "trans": [ 923.8481, -53.4899, 568.1422], // top of mushroom rock above lights, south corner of bend between top/bottom 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 923.8481, -53.4899, 568.1422, 10],
+      "lump": {
+        "name":"nstb-skill-72"
+      }
     }
+
 
   ]
 }

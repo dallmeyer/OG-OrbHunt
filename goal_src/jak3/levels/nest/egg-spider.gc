@@ -1553,6 +1553,15 @@
       (('dead)
        (let ((v0-1 (the-as object (+ (-> self count-death) 1))))
          (set! (-> self count-death) (the-as uint v0-1))
+         (when (and (= (-> self count-death) 100) (name= (-> self name) "spider-manager-1"))
+          (let ((o (the skill (process-by-ename "nsta-skill-78"))))
+            (when o
+              (vector-copy! (-> o base) (-> (the process-drawable proc) root trans))
+              (+! (-> o base y) (meters 1))
+              (vector-copy! (-> o root trans) (-> o base))
+              )
+            )
+          )
          v0-1
          )
        )

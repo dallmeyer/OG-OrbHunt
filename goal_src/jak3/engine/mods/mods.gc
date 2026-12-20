@@ -1710,6 +1710,14 @@
         )
 
       (case (-> alt-actor etype symbol)
+        (('spider-manager)
+          (let ((dc (send-event (-> alt-actor extra process) 'count-death)))
+            (when (or (not dc) (< dc 100))
+              ;; havent killed 100 spiders, prevent pickup/hide
+              (return #f)
+              )
+            )
+          )
         (('yakow 'yakow-dummy)
           (when (zero? (-> (the yakow (-> alt-actor extra process)) incoming-attack-id))
             ;; yakow hasnt been attacked yet, prevent pickup/hide
