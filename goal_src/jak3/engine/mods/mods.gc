@@ -2323,11 +2323,14 @@
 
   ;; mhcity
   (let ((r1277 (region-lookup-by-id 1277))
-        (r1280 (region-lookup-by-id 1280)))
+        (r1280 (region-lookup-by-id 1280))
+        (r1821 (region-lookup-by-id 1821)))
     (when r1277
       (set! (-> r1277 on-enter) '(want-display 'towera 'display))) ;; skip task check for display
     (when r1280
       (set! (-> r1280 on-enter) '(want-load 'ctywide-mh 'mhcityb 'towera))) ;; skip task check for load
+    (when r1821
+      (set! (-> r1821 on-enter) '())) ;; no jetboard play hint
     )
   ;; conditionally load in lctydest
   (cond 

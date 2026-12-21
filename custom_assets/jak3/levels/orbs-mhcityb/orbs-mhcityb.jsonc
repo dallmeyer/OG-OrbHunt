@@ -119,7 +119,220 @@
         "name":"mhcityb-skill-05",
         "dark-eco-orb": ["int32", 2]
       }
-    }//,
+    },
+    {
+      "trans": [ -321.9165, 2.0392, 577.9681], // inside vein on left side of steps into tower
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -321.9165, 2.0392, 577.9681, 10],
+      "lump": {
+        "name":"mhcityb-skill-06",
+        "alt-actor": "mhcity-vein-writhing-large-30"
+      }
+    },
+    {
+      "trans": [ -300.0706, 19.0121, 572.3275], // inside finger claw around right side of doorway into tower
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [-300.0706, 19.0121, 572.3275, 10],
+      "lump": {
+        "name":"mhcityb-skill-07",
+        "alt-actor": "mhcity-claw-finger-small-104"
+      }
+    },
+    {
+      "trans": [ -289.9789, 20.8696, 704.9251], // inside big vine wriggler on east wall of NW end
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -289.9789, 20.8696, 704.9251, 10],
+      "lump": {
+        "name":"mhcityb-skill-08",
+        "alt-actor": "mhcity-vine-wriggler-big-69"
+      }
+    },
+    {
+      "trans": [ -396.9121, 8.8789, 625.6133], // inside vine wriggler on inside coping, NW
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -396.9121, 8.8789, 625.6133, 10],
+      "lump": {
+        "name":"mhcityb-skill-09",
+        "alt-actor": "mhcity-vine-wriggler-7"
+      }
+    },
+    {
+      "trans": [ -418.1927, 10.0870, 677.0826], // inside egg wiggler on west side of NW area
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -418.1927, 10.0870, 677.0826, 10],
+      "lump": {
+        "name":"mhcityb-skill-10",
+        "alt-actor": "mhcity-grunt-egg-c-15"
+      }
+    },
+    {
+      "trans": [ -302.1042, -4.2995, 592.0429], // near barfpit at steps leading to MH tower 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -302.1042, -4.2995, 592.0429, 10],
+      "lump": {
+        "name":"mhcityb-skill-11",
+        "bob-scale": ["float", 0.5625]
+      }
+    },
+    {
+      "trans": [ -250.1374, 6.2731, 753.6724], // over electric part of middle purple grind rail 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -250.1374, 6.2731, 753.6724, 10],
+      "lump": {
+        "name":"mhcityb-skill-12"
+      }
+    },
+    {
+      "trans": [ -346.6611, 7.9107, 796.4172], // hidden behind eggsac on island tower at midwest hairpin turn 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -346.6611, 7.9107, 796.4172, 10],
+      "lump": {
+        "name":"mhcityb-skill-13"
+      }
+    },
+    {
+      "trans": [ -315.4743, 24.5466, 766.7562], // up high along interior of hairpin turn in midwest 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -315.4743, 24.5466, 766.7562, 10],
+      "lump": {
+        "name":"mhcityb-skill-14"
+      }
+    },
+    {
+      "trans": [ -242.5484, 8.2515, 661.0693], // down low on left of spiky mouth west/north of middle section
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0.0168, 0.2249, 0.0038, -0.9742],
+      "bsphere": [ -242.5484, 8.2515, 661.0693, 10],
+      "lump": {
+        "name":"mhcityb-skill-15"
+      }
+    },
+    {
+      "trans": [ -221.4943, 12.6792, 656.2160], // behind spikes on right of spiky mouth west/north of middle section
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -221.4943, 12.6792, 656.2160, 10],
+      "lump": {
+        "name":"mhcityb-skill-16"
+      }
+    },
+    {
+      "trans": [ -75.1780, 1.2599, 690.5509], // standpoint below coping near barfpit, outside of hairpin turn in NE 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -75.1780, 1.2599, 690.5509, 10],
+      "lump": {
+        "name":"mhcityb-skill-17"
+      }
+    },
+    {
+      "trans": [ -137.1925, 35.7384, 701.3134], // up high along inside of hairpin turn in NE 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -137.1925, 35.7384, 701.3134, 10],
+      "lump": {
+        "name":"mhcityb-skill-18"
+      }
+    },
+    {
+      "trans": [ -315.4126, 13.8355, 860.0573], // wriggler vine at south wall of west side, need dark jak I think
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -315.4126, 13.8355, 860.0573, 10],
+      "lump": {
+        "name":"mhcityb-skill-19",
+        "alt-actor": "mhcity-vine-wriggler-39"
+      }
+    },
+    {
+      "trans": [ -61.2182, 20.7739, 776.2102], // wriggler big vine along SE wall
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -61.2182, 20.7739, 776.2102, 10],
+      "lump": {
+        "name":"mhcityb-skill-20",
+        "alt-actor": "mhcity-vine-wriggler-big-52"
+      }
+    },
+    {
+      "trans": [ -208.0900, 16.2536, 825.4235], // left middle claw around "mouth" just north of mhcitya line, west side
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -208.0900, 16.2536, 825.4235, 10],
+      "lump": {
+        "name":"mhcityb-skill-21",
+        "alt-actor": "mhcity-claw-finger-small-110"
+      }
+    },
+    {
+      "trans": [ -147.0495, 5.4851, 643.7684], // vine wriggler hanging over barfpit, bring zoomer over and use it as safety net
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -147.0495, 5.4851, 643.7684, 10],
+      "lump": {
+        "name":"mhcityb-skill-22",
+        "alt-actor": "mhcity-vine-wriggler-45"
+      }
+    },
+    {
+      "trans": [  -141.0960, 9.4828, 856.0073], // writhing vine on east side just before mhcitya line
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -141.0960, 9.4828, 856.0073, 10],
+      "lump": {
+        "name":"mhcityb-skill-23",
+        "alt-actor": "mhcity-vein-writhing-large-26"
+      }
+    },
+    {
+      "trans": [ -377.2105, 3.0552, 729.6616], // underneath tower over barfpit in middle of west section 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -377.2105, 3.0552, 729.6616, 10],
+      "lump": {
+        "name":"mhcityb-skill-24"
+      }
+    },
 
-  ]
+    {
+      "trans": [ -146.0665, 71.2786, 645.6734], // up high on NE path 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -146.0665, 71.2786, 645.6734, 10],
+      "lump": {
+        "name":"mhcityb-skill-hover-01",
+        "pickup-amount": ["float", 3.0] // hover
+      }
+    }
+
+  ] 
 }

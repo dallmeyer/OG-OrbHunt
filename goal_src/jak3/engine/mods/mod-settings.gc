@@ -778,8 +778,8 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
   20 ;; "Metal Head Tower"	;; 28
   9 ;; "Metal Head Tower (Entrance)"	;; 29
   4 ;; "Metal Head Tower (Top)"	;; 30
-  109 ;; "Metalhead Nest (East)"	;; 31
-  72 ;; "Metalhead Nest (West)"	;; 32
+  113 ;; "Metalhead Nest (East)"	;; 31
+  88 ;; "Metalhead Nest (West)"	;; 32
   29 ;; "Monk Temple (Center)"	;; 33
   8 ;; "Monk Temple (Entrance)"	;; 34
   45 ;; "Monk Temple (Exterior)"	;; 35
@@ -846,11 +846,12 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
   26 ;; "Palace (Rooftop)"	;; 96
   ))
 
-(define *total-orbs* 3655)
+(define *total-orbs* 3675)
 ;; TODO: re-enable this
-;; (dotimes (lvl-idx LEVEL_ID_LEN)
-;;   (+! *total-orbs* (-> *level-orb-total-counts-fixed* lvl-idx))
-;;   )
+(set! *total-orbs* 0)
+(dotimes (lvl-idx LEVEL_ID_LEN)
+  (+! *total-orbs* (-> *level-orb-total-counts-fixed* lvl-idx))
+  )
 
 (define *tmp-need-orb-str* (new 'global 'string 512 (the-as string #f)))
 (defun need-orbs-string ((idx uint))

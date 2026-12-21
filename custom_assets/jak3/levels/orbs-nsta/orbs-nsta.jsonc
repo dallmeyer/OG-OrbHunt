@@ -79,11 +79,11 @@
       }
     },
     {
-      "trans": [ 1400.3007, -88.5635, 409.6448], // IJ under bridge
+      "trans": [ 1400.3006, -87.4232, 409.6448], // IJ under bridge
       "etype": "skill",
       "game_task": 0,
-      "quat" : [0, 0, 0, 1],
-      "bsphere": [ 1400.3007, -88.5635, 409.6448, 10],
+      "quat" : [1, 0, 0, 0], // upside down
+      "bsphere": [ 1400.3006, -87.4232, 409.6448, 10],
       "lump": {
         "name":"nsta-skill-03"
       }
@@ -1065,6 +1065,47 @@
       "bsphere": [ 1604.9814, -58.5810, 424.7662, 10],
       "lump": {
         "name":"nsta-skill-99"
+      }
+    },
+    {
+      "trans": [ 1567.0247, -100.7417, 322.5937], // low corner behind egg towards north big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1567.0247, -100.7417, 322.5937, 10],
+      "lump": {
+        "name":"nsta-skill-100",
+        "bob-scale": ["float", 0.8437]
+      }
+    },
+    {
+      "trans": [ 1542.3439, -52.1121, 516.1897], // up on dark tubing up near ceiling in middle of big room, dune hop eject using hill to NE 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1542.3439, -52.1121, 516.1897, 10],
+      "lump": {
+        "name":"nsta-skill-101"
+      }
+    },
+    {
+      "trans": [ 1584.7514, -58.7834, 312.9698], // on dark tubing up above lights, north eastish big room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1584.7514, -58.7834, 312.9698, 10],
+      "lump": {
+        "name":"nsta-skill-102"
+      }
+    },
+    {
+      "trans": [ 1275.5740, -72.7918, 486.5265], // small cubby in rock wall west big room, under lights along interior wall blocking mud river 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ 1275.5740, -72.7918, 486.5265, 10],
+      "lump": {
+        "name":"nsta-skill-103"
       }
     },
 

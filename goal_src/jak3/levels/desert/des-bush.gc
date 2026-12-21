@@ -794,19 +794,26 @@
     (when (nonzero? (-> self actor-group-count))
       (let ((v1-4 (-> self actor-group 0 data)))
         (when v1-4
-          (let ((a1-0 (new 'stack-no-clear 'event-message-block)))
-            (set! (-> a1-0 from) (process->ppointer self))
-            (set! (-> a1-0 num-params) 0)
-            (set! (-> a1-0 message) 'trigger)
-            (let ((t9-0 send-event-function)
-                  (v1-5 (-> v1-4 0 actor))
-                  )
-              (t9-0
-                (if v1-5
-                    (-> v1-5 extra process)
+          (let ((a1-0 (new 'stack-no-clear 'event-message-block))
+                (started? #f))
+            (until started? ;; orbhunt - make sure we get the event sent to first ring
+              (set! (-> a1-0 from) (process->ppointer self))
+              (set! (-> a1-0 num-params) 0)
+              (set! (-> a1-0 message) 'trigger)
+              (let ((t9-0 send-event-function)
+                    (v1-5 (-> v1-4 0 actor))
                     )
-                a1-0
+                (set! started? (the-as symbol
+                    (t9-0
+                      (if v1-5
+                          (-> v1-5 extra process)
+                          )
+                      a1-0
+                      )
+                    )
+                  )
                 )
+              (suspend)
               )
             )
           0

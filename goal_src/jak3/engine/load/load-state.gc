@@ -333,15 +333,17 @@
   (when arg2
     (let ((s1-0 (lookup-level-info arg2)))
       ;; (inspect s1-0)
-      ;; (format 0 "add-want-level ~A~%" arg2)
+      ;; (format 0 "add-want-level ~A ~D~%" arg2 (-> arg1 0))
       (cond
         ((>= (-> arg1 0) 10)
+         (format 0 "couldn't want-add-level ~A because sv-16 is too big~%" arg2)
          )
         ((and (logtest? (-> s1-0 level-flags) (level-flags orb-hunt)) (side-mish-active?))
          ;; side mish active, skip orb-hunt (borrow) levels
          (format 0 "side mission active, skipping level ~A~%" (-> s1-0 name))
          )
         ((and (-> s1-0 borrow) (-> s1-0 borrow alias))
+        ;;  (format 0 "borrow alias case~%")
          (let* ((s0-1 (borrow-city-expansion (the-as pair (-> s1-0 borrow alias))))
                 (a0-3 (-> s1-0 borrow alias))
                 (s1-1 ((method-of-type (rtype-of a0-3) length) a0-3))
@@ -373,6 +375,7 @@
            )
          )
         (else
+          ;; (format 0 "else case~%")
           (set! (-> arg0 (-> arg1 0) name) arg2)
           (set! (-> arg0 (-> arg1 0) display?) arg3)
           (set! (-> arg0 (-> arg1 0) force-vis?) arg4)
@@ -409,15 +412,18 @@
         )
       )
     )
+  ;; (format 0 "add-want-level finish ~A ~D~%" arg2 (-> arg1 0))
   0
   )
 
 (defmethod add-borrow-levels ((this load-state))
+  ;; (format 0 "add-borrow-levels~%")
+  ;; clear want of any borrow levels
   (dotimes (s5-0 10)
     (let ((a0-1 (-> this want s5-0 name)))
       (when a0-1
         (let ((a0-2 (lookup-level-info a0-1)))
-          (when (= (-> a0-2 memory-mode) (level-memory-mode borrow))
+          (when (or (= (-> a0-2 memory-mode) (level-memory-mode borrow)) (= (-> a0-2 memory-mode) (level-memory-mode borrow4))) ;; added borrow4 here for lctydest getting stuck
             (set! (-> this want s5-0 name) #f)
             (set! (-> this want s5-0 display?) #f)
             (set! (-> this want s5-0 force-vis?) #f)
@@ -428,6 +434,7 @@
       )
     )
   (let ((sv-16 0))
+    ;; add non-borrow want levels, this will lookup their borrowers and add them too
     (dotimes (s5-1 10)
       (if (-> this want s5-1 name)
           (add-want-level

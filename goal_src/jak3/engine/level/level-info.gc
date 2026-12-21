@@ -2748,10 +2748,10 @@
                       :name "ctyport-warp-2"
                       :level 'ctyport
                       :flags (continue-flags no-auto)
-                      :trans (new 'static 'vector :x (meters 166.5346) :y (meters 4.2603) :z (meters 1237.4639) :w 1.0)
-                      :camera-trans (new 'static 'vector :x (meters 177.8616) :y (meters 9.2479) :z (meters 1233.8469) :w 1.0)
-                      :quat (new 'static 'vector4h :data (new 'static 'array int16 4 -24 -16021 43 -28582))
-                      :camera-rot (new 'static 'array int16 9 12973 0 30089 -4159 32452 1793 -29800 -4529 12848)
+                      :trans (new 'static 'vector :x (meters 173.0109) :y (meters 4.3770) :z (meters 1243.6878) :w 1.0)
+                      :camera-trans (new 'static 'vector :x (meters 184.0859) :y (meters 9.2122) :z (meters 1246.0286) :w 1.0)
+                      :quat (new 'static 'vector4h :data (new 'static 'array int16 4 -23 -16576 39 -28264))
+                      :camera-rot (new 'static 'array int16 9 -5510 0 32300 -4768 32407 -813 -31946 -4837 -5450)
                       :on-goto #f
                       :vis-nick 'ctyport
                       :vehicle-type #x1b
@@ -3704,7 +3704,7 @@
                  :callback-list '((34 . towera-logout) (35 . towera-activate) (33 . towera-login))
                  :borrow (new 'static 'level-borrow-info
                    :alias #f
-                   :borrow-size (new 'static 'array uint16 5 #x13a1 #xa #x0 #x0 #x0)
+                   :borrow-size (new 'static 'array uint16 5 #x13a1 #xa0 #x0 #x0 #x0)
                    :borrow-info (new 'static 'array object 5 '(ltowera display) '(orbs-ltowera display) #f #f #f)
                    )
                  :bottom-height (meters -150)
@@ -5412,8 +5412,8 @@
                       :name "mhcitya-near-ctyport"
                       :level 'mhcitya
                       :flags (continue-flags no-auto)
-                      :trans (new 'static 'vector :x -1554046.6 :y 40081.0 :z 4844935.0 :w 1.0)
-                      :camera-trans (new 'static 'vector :x -1566354.2 :y 60167.78 :z 4890765.5 :w 1.0)
+                      :trans (new 'static 'vector :x (meters -386.1896) :y (meters 9.2717) :z (meters 1185.5543) :w 1.0)
+                      :camera-trans (new 'static 'vector :x (meters -392.7460) :y (meters 14.4181) :z (meters 1196.2056) :w 1.0)
                       :quat (new 'static 'vector4h :data (new 'static 'array int16 4 0 #x7f9c 0 #x9e1))
                       :camera-rot (new 'static 'array int16 9 -31652 0 -8470 #x3f4 #x7f13 -3784 #x20d8 -3915 -31423)
                       :on-goto #f
