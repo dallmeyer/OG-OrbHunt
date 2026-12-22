@@ -38,7 +38,7 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 (define ORB_HUNT_DEBUG? #f) ;; when #t, hold L2 for extra debug prints
-(define startingDebugContinuePoint "nsta-start")
+(define startingDebugContinuePoint "towera-start")
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;; Define Custom Settings Variables to use in mods
@@ -773,7 +773,7 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
   39 ;; "Industrial Zone (North)"	;; 23
   63 ;; "Industrial Zone (South)"	;; 24
   39 ;; "Main Town Ruins"	;; 25
-  5 ;; "Metal Head City (North)"	;; 26
+  25 ;; "Metal Head City (North)"	;; 26
   19 ;; "Metal Head City (South)"	;; 27
   20 ;; "Metal Head Tower"	;; 28
   9 ;; "Metal Head Tower (Entrance)"	;; 29
@@ -846,7 +846,7 @@ if the result of rand-vu-int-range is 1, then DANCE! if it is not 1, then Don't 
   26 ;; "Palace (Rooftop)"	;; 96
   ))
 
-(define *total-orbs* 3675)
+(define *total-orbs* 3695)
 ;; TODO: re-enable this
 (set! *total-orbs* 0)
 (dotimes (lvl-idx LEVEL_ID_LEN)

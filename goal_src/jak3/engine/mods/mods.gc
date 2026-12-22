@@ -1106,6 +1106,31 @@
       (logior! (-> arg0 extra perm status) (entity-perm-status dead)) ;; relocated to mhcitya
       )
     
+    ;; MHCITY
+    (('mhcity-vein-writhing-large-24) (set-vector-meters! (-> arg0 extra trans) -32.3479 9.0093 1000.5932)
+      (quaternion-set! (-> arg0 quat)  0.1600  0.0559  -0.2170  -0.9613))
+
+    ;; TOWER
+    (('crate-1280) (set-vector-meters! (-> arg0 extra trans) -295.3934 8.5254 524.8749)
+      (quaternion-set! (-> arg0 quat)  0.0253  -0.0059  -0.1073  0.9938))
+    (('crate-1281) (set-vector-meters! (-> arg0 extra trans) -336.1846 26.0853 461.4669)
+      (quaternion-set! (-> arg0 quat)  0.1477  0.2312  -0.0655  0.9593))
+    (('crate-1282) (set-vector-meters! (-> arg0 extra trans) -306.6955 34.1953 404.0167)
+      (quaternion-set! (-> arg0 quat)  -0.3912  0.5904  -0.5851  -0.3948))
+    (('crate-1283) (set-vector-meters! (-> arg0 extra trans) -274.4044 20.3653 474.6416)
+      (quaternion-set! (-> arg0 quat)  -0.4443  0.5550  -0.5133  -0.4804))
+    (('crate-1284) (set-vector-meters! (-> arg0 extra trans) -219.4602 46.6391 379.3393)
+      (quaternion-set! (-> arg0 quat)  0.2587  0.2975  0.5998  0.6962))
+    (('crate-1285) (set-vector-meters! (-> arg0 extra trans) -349.9522 37.6522 372.6758)
+      (quaternion-set! (-> arg0 quat)  0.2157  -0.0315  0.1470  0.9647))
+    (('crate-1286) (set-vector-meters! (-> arg0 extra trans) -323.0247 19.2153 487.8230)
+      (quaternion-set! (-> arg0 quat)  -0.0365  0.6036  -0.0480  0.7949))
+    (('crate-1287) (set-vector-meters! (-> arg0 extra trans) -388.1506 33.1490 385.0061)
+      (quaternion-set! (-> arg0 quat)  0.3206  0.9166  -0.1316  0.1988))
+    (('crate-1288) (set-vector-meters! (-> arg0 extra trans) -261.6149 75.5727 383.9146)
+      (quaternion-set! (-> arg0 quat)  0.0915  0.7164  0.0102  0.6914))
+    (('crate-1289) (set-vector-meters! (-> arg0 extra trans) -346.5496 3.9224 421.6509)
+      (quaternion-set! (-> arg0 quat)  0.1007  -0.0993  0.0315  0.9894))
 
     ;; ====== SEWL (sewers 1.1) ======
     (('crate-1249) (set-vector-meters! (-> arg0 extra trans) 435.5313 -137.9920 -224.8183) ;; in corner behind halfpipe
@@ -1710,6 +1735,11 @@
         )
 
       (case (-> alt-actor etype symbol)
+        (('mhcity-puffer-large)
+          (when (and (not (name= (-> alt-actor extra process state name) 'blowing)))
+            ;; no pickup/visible unless its blowing
+            (return #f))
+          )
         (('spider-manager)
           (let ((dc (send-event (-> alt-actor extra process) 'count-death)))
             (when (or (not dc) (< dc 100))

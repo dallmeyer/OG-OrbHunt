@@ -249,6 +249,102 @@
         "dark-eco-orb": ["int32", -1]
       }
     },
+    {
+      "trans": [ -362.7465, -4.7179, 1070.3953], // inside final (from sewers) dark eco orb
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -362.7465, -4.7179, 1070.3953, 10],
+      "lump": {
+        "name":"mhcitya-skill-17",
+        "alt-actor": "mhcity-vein-writhing-small-5"
+      }
+    },
+    {
+      "trans": [ -375.8372, 10.2014, 939.5101 ], // inside egg near forest
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -375.8372, 10.2014, 939.5101  , 10],
+      "lump": {
+        "name":"mhcitya-skill-18",
+        "alt-actor": "mhcity-grunt-egg-b-9"
+      }
+    },
+    {
+      "trans": [ -248.4762, 14.1821, 968.4339], // in gap in bridge over barfpit, towards forest 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -248.4762, 14.1821, 968.4339, 10],
+      "lump": {
+        "name":"mhcitya-skill-19"
+      }
+    },
+    {
+      "trans": [ -293.3346, 9.2466, 975.1725], // down in corner of plants/roots along inner turn towards forest 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -293.3346, 9.2466, 975.1725, 10],
+      "lump": {
+        "name":"mhcitya-skill-20"
+      }
+    },
+    {
+      "trans": [ -309.5504, 20.6075, 885.5595], // behind MH trunk/roots on north wall a bit before forest 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -309.5504, 20.6075, 885.5595, 10],
+      "lump": {
+        "name":"mhcitya-skill-21"
+      }
+    },
+    {
+      "trans": [ -286.8531, 11.5172, 1022.4628], // inside puffer along west wall by 3 way intersection 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -286.8531, 11.5172, 1022.4628, 10],
+      "lump": {
+        "name":"mhcitya-skill-22",
+        "bob-scale": ["float", -1.0], // no bob
+        "alt-actor": "mhcity-puffer-large-9"
+      }
+    },
+    {
+      "trans": [ -32.3479, 10.0093, 1000.5932], // inside vein-writhing-large (sus) on west side of path before turn to mhcityb
+      "etype": "skill",
+      "game_task": 0,
+      "quat" : [0, 0, 0, 1],
+      "bsphere": [ -32.3479, 10.0093, 1000.5932, 10],
+      "lump": {
+        "name":"mhcitya-skill-23",
+        "alt-actor": "mhcity-vein-writhing-large-24"
+      }
+    },
+    {
+      "trans": [ -58.3792, 13.3020, 1047.3731], // right side of "mouth" on east path (west side) before turn to mhcityb 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -58.3792, 13.3020, 1047.3731, 10],
+      "lump": {
+        "name":"mhcitya-skill-24",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ -60.2347, 35.7512, 1052.7945], // up high on "mouth" on east path (west side) before turn to mhcityb 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -60.2347, 35.7512, 1052.7945, 10],
+      "lump": {
+        "name":"mhcitya-skill-25"
+      }
+    },
 
     // hover orbs
 

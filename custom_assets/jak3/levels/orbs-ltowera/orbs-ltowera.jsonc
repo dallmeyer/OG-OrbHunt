@@ -149,6 +149,273 @@
       "lump": {
         "name":"ltowera-skill-09"
       }
+    },
+    {
+      "trans": [ -314.4869, 8.4573, 501.7673], // between smaller tube structure just before circle void 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -314.4869, 8.4573, 501.7673, 10],
+      "lump": {
+        "name":"ltowera-skill-10"
+      }
+    },
+    {
+      "trans": [ -283.6816, 27.5594, 484.2398], // up on roots in SE of circle void room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -283.6816, 27.5594, 484.2398, 10],
+      "lump": {
+        "name":"ltowera-skill-11"
+      }
+    },
+    {
+      "trans": [ -287.5772, 8.4794, 445.9050], // between eggs in NE of circle void room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -287.5772, 8.4794, 445.9050, 10],
+      "lump": {
+        "name":"ltowera-skill-12",
+        "bob-scale": ["float", 0.1875]
+      }
+    },
+    {
+      "trans": [ -336.6846, 28.1837, 479.8251], // up on roots in SW of circle void room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -336.6846, 28.1837, 479.8251, 10],
+      "lump": {
+        "name":"ltowera-skill-13"
+      }
+    },
+    {
+      "trans": [ -325.1452, 33.3698, 483.7941], // up on roots in SW of circle void room, follow from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -325.1452, 33.3698, 483.7941, 10],
+      "lump": {
+        "name":"ltowera-skill-14"
+      }
+    },
+    {
+      "trans": [ -305.9556, 3.3758, 461.7835], // in circle void just above deathplane 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -305.9556, 3.3758, 461.7835, 10],
+      "lump": {
+        "name":"ltowera-skill-15"
+      }
+    },
+    {
+      "trans": [ -293.7368, 28.9453, 432.6363], // up on roots near ceiling in NE of circle void room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -293.7368, 28.9453, 432.6363, 10],
+      "lump": {
+        "name":"ltowera-skill-16"
+      }
+    },
+    {
+      "trans": [ -328.0080, 21.8037, 433.4684], // up on arch roots thing just before void with 2 floating plats 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -328.0080, 21.8037, 433.4684, 10],
+      "lump": {
+        "name":"ltowera-skill-17",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ -333.2715, 36.9838, 435.3017], // way up on roots near ceiling just before void with 2 floating plats, abah from ^
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -333.2715, 36.9838, 435.3017, 10],
+      "lump": {
+        "name":"ltowera-skill-18"
+      }
+    },
+    {
+      "trans": [ -358.9258, 11.9239, 413.5741], // down low on vines near deathplane and 2 floating plats 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -358.9258, 11.9239, 413.5741, 10],
+      "lump": {
+        "name":"ltowera-skill-19"
+      }
+    },
+    {
+      "trans": [ -380.6008, 16.7236, 444.1055], // freebie on tubes along outer west wall by floating plats
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -380.6008, 16.7236, 444.1055, 10],
+      "lump": {
+        "name":"ltowera-skill-20"
+      }
+    },
+    {
+      "trans": [ -386.7394, 4.6453, 410.2624], // down low in corner near deathplane after 2 floating plats, abah just to get back up
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -386.7394, 4.6453, 410.2624, 10],
+      "lump": {
+        "name":"ltowera-skill-21",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ -373.2912, 40.5271, 444.6620], // between outer west wall and roots near 2 floating plats, jump from first one while raised
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -373.2912, 40.5271, 444.6620, 10],
+      "lump": {
+        "name":"ltowera-skill-22"
+      }
+    },
+    {
+      "trans": [ -334.4909, 38.6477, 408.8204], // triangle gap in roots/inner wall, NW
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -334.4909, 38.6477, 408.8204, 10],
+      "lump": {
+        "name":"ltowera-skill-23"
+      }
+    },
+    {
+      "trans": [ -260.0907, 41.9966, 399.0102], // behind roots / tow-spawner in NE, inner wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -260.0907, 41.9966, 399.0102, 10],
+      "lump": {
+        "name":"ltowera-skill-24"
+      }
+    },
+    {
+      "trans": [ -253.3608, 64.8534, 367.9343], // orba019 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -253.3608, 64.8534, 367.9343, 10],
+      "lump": {
+        "name":"ltowera-skill-25"
+      }
+    },
+    {
+      "trans": [ -241.4567, 48.5460, 359.5507], // in corner of roots on northeast outer wall 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -241.4567, 48.5460, 359.5507, 10],
+      "lump": {
+        "name":"ltowera-skill-26",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ -231.9708, 67.1605, 371.0852], // on top of root way overhead in NE corner, abah concussor perfectly from ^ and slide up here 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -231.9708, 67.1605, 371.0852, 10],
+      "lump": {
+        "name":"ltowera-skill-27"
+      }
+    },
+    {
+      "trans": [ -252.5861, 52.5848, 403.4808], // on tubing around tow-spawner in NE corner
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -252.5861, 52.5848, 403.4808, 10],
+      "lump": {
+        "name":"ltowera-skill-28",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ -250.9698, 68.5051, 391.9841], // on top of root overhead in NE corner, abah slide up from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -250.9698, 68.5051, 391.9841, 10],
+      "lump": {
+        "name":"ltowera-skill-29"
+      }
+    },
+    {
+      "trans": [ -378.7885, 29.5195, 374.0622], // prize for killing all enemies from spawner just past floating plats
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [0, 0, 0, 1],
+      "bsphere": [ -378.7885, 29.5195, 374.0622, 10],
+      "lump": {
+        "name":"ltowera-skill-30",
+        "alt-actor": "tow-spawner-2"
+      }
+    },
+    {
+      "trans": [ -324.5820, 32.9395, 406.6581], // behind jukebox machine looking thing in corner on steps up from west to east
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -324.5820, 32.9395, 406.6581, 10],
+      "lump": {
+        "name":"ltowera-skill-31"
+      }
+    },
+    {
+      "trans": [ -248.8316, 41.8642, 429.3469], // on slippery roots parallel to bridge in last room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -248.8316, 41.8642, 429.3469, 10],
+      "lump": {
+        "name":"ltowera-skill-32",
+        "pickup-amount": ["float", 2.0] // abah hint
+      }
+    },
+    {
+      "trans": [ -251.9703, 64.5570, 414.3543], // up high along west wall next to bridge in last room, abah from ^ 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -251.9703, 64.5570, 414.3543, 10],
+      "lump": {
+        "name":"ltowera-skill-33"
+      }
+    },
+    {
+      "trans": [ -243.0388, 61.0703, 486.3814], // cubby in roots behind trunk in SW of last room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -243.0388, 61.0703, 486.3814, 10],
+      "lump": {
+        "name":"ltowera-skill-34"
+      }
+    },
+    {
+      "trans": [ -206.5830, 64.7014, 496.6743], // up high gap in ceiling in SE corner of last room 
+      "etype": "skill",
+      "game_task": 0,
+      "quat": [ 0, 0, 0, 1],
+      "bsphere": [ -206.5830, 64.7014, 496.6743, 10],
+      "lump": {
+        "name":"ltowera-skill-35"
+      }
     }//,
 
   ]
